@@ -1,0 +1,194 @@
+{
+  "slug": "b2b-webinar",
+  "title": "B2B Lead-Gen Webinar & Live Demo",
+  "vertical": "B2B Demand Gen & Events",
+  "summary": "Speaker-authority framing, agenda-takeaway proof cards, and zero-fluff registration CTA locks for B2B live workshops.",
+  "tags": ["b2b", "webinar", "event", "lead-gen", "demo"],
+  "brand": {
+    "name": "Meridian Ops",
+    "tagline": "Live engineering workshops on cutting cloud egress waste without downtime.",
+    "category": "B2B Event / Live Technical Workshop",
+    "domain": "meridianops.example",
+    "voice": {
+      "tone": "Direct, practitioner-to-practitioner, zero pitch-deck fluff",
+      "personality": ["Candid", "Practical", "Data-Backed"],
+      "do": [
+        "State exact date/duration, 3 concrete takeaways, and whether a live Q&A + replay are included",
+        "Lead with a real dollar/latency problem practitioners recognize immediately",
+        "Respect busy calendars—emphasize '40-min live build, zero slideware'"
+      ],
+      "dont": [
+        "Never imply 'mandatory' urgency or fake 'only 3 seats left' countdowns on digital streams",
+        "Never promise unverified guest speakers or logos",
+        "Avoid generic stock handshake photography—favor editorial portrait + clean agenda cards"
+      ]
+    }
+  },
+  "product": {
+    "name": "Live Workshop: Zero-Downtime Cloud Egress Audit",
+    "summary": "40-minute live architecture teardown showing FinOps and SRE leads how to map cross-AZ data transfer spikes and reclaim 30%+ monthly spend.",
+    "price_tier": "Free Live Registration + Replay Kit",
+    "key_features": [
+      "40-minute live terminal & architecture teardown (zero marketing slides)",
+      "Downloadable Terraform & VPC flow-log audit checklist included",
+      "15-minute unscripted live Q&A with principal infrastructure leads",
+      "On-demand HD replay + annotated config repo sent to all registrants"
+    ],
+    "value_props": [
+      "Spot hidden cross-AZ NAT gateway leaks inside your own billing export in 10 minutes",
+      "Walk away with production-tested Terraform rules—not vague strategy theory",
+      "Attend live or watch the full annotated teardown async with your team"
+    ],
+    "proof_points": [
+      "1,900+ infrastructure engineers attended our Q3 teardown series",
+      "40-minute live build + 15-minute open Q&A",
+      "Free replay & Terraform checklist sent immediately after"
+    ],
+    "offer_cta": "Save Your Seat — Get Replay & Audit Kit"
+  },
+  "palette": {
+    "primary": "#111827",
+    "secondary": "#1E3A5F",
+    "accent": "#F97316",
+    "surface": "#F8FAFC",
+    "ink": "#0F172A",
+    "muted": "#64748B"
+  },
+  "target_personas": [
+    {
+      "name": "The Cloud Infrastructure Lead",
+      "role": "Staff SRE / Cloud Architect (50–500 engineers)",
+      "pain_points": [
+        "Cloud egress bills creep up 20% every quarter with zero clear owner",
+        "Most vendor webinars are 45 minutes of veiled sales pitches"
+      ],
+      "desired_outcome": "Actionable VPC flow-log queries she can run right after the call",
+      "objection": "Doesn't want to sit through a generic marketing deck",
+      "angle": "Zero slideware—40-minute live terminal teardown + downloadable Terraform audit pack"
+    },
+    {
+      "name": "The FinOps / EngOps Director",
+      "role": "Director of Engineering Operations",
+      "pain_points": [
+        "Needs concrete savings wins before next quarter's budget review"
+      ],
+      "desired_outcome": "Repeatable audit playbook to hand straight to platform squads",
+      "objection": "Calendar is slammed Tuesday–Thursday",
+      "angle": "Register in 10 seconds to get the HD replay + annotated checklist automatically"
+    },
+    {
+      "name": "The Scaling Startup CTO",
+      "role": "Technical Co-Founder (Seed–Series B)",
+      "pain_points": [
+        "Multi-region traffic costs suddenly rival compute bills"
+      ],
+      "desired_outcome": "Quick architectural fixes before hiring a dedicated FinOps person",
+      "objection": "Worried fixes will require risky downtime",
+      "angle": "Zero-downtime routing patterns demonstrated step-by-step live"
+    }
+  ],
+  "compliance_guardrails": [
+    "Quote exact workshop duration, replay terms, and attendee counts from the brief only.",
+    "Never invent fake seat scarcity on unlimited digital broadcasts.",
+    "Keep >= 20% crisp geometric negative space in banners for event date, time, and speaker title lockups."
+  ],
+  "visual_art_direction": {
+    "style": "Executive editorial studio portrait meets crisp architectural blueprint geometry",
+    "lighting": "Balanced softbox key light with subtle cool-slate fill and warm orange edge accent",
+    "lens_and_framing": "85mm f/2.8 confident editorial framing; crisp architectural grid backdrops",
+    "set_design": "Modern studio desk, clean dark architectural acoustic paneling, subtle glass diagram board",
+    "color_grading": "Deep midnight navy shadows, crisp white paper clarity, energetic signal-orange accents",
+    "typography_notes": "Authoritative geometric sans headlines with date/time badge pills"
+  },
+  "hook_formulas": {
+    "pain_hook": "Skip another 45-minute webinar that turns out to be a sales deck.",
+    "outcome_proof": "{proof_point} — leave with a live VPC egress audit you can run today.",
+    "curiosity_offer": "Where is 30% of your cloud bill hiding? See it live in {product_name}."
+  },
+  "static_ad_recipes": [
+    {
+      "deliverable": "hero_poster",
+      "aspect_ratio": "4:5",
+      "layout": "Studio podium/desk speaker visual paired with floating architectural topology card",
+      "focal_zone": "Lower two-thirds confident speaker desk framing + illuminated schematic",
+      "overlay_zone": "Clean upper-third deep slate void for event title, date, and Free Seat badge",
+      "art_direction": "Warm signal-orange rim highlight separating subject from architectural slate"
+    },
+    {
+      "deliverable": "paid_social_carousel",
+      "aspect_ratio": "1:1",
+      "layout": "4-slide problem hook, 3-bullet agenda, downloadable Terraform kit, registration CTA",
+      "slide_flow": [
+        "Slide 1: Cloud bill spike visual contrast hook",
+        "Slide 2: Live teardown terminal & topology card",
+        "Slide 3: Downloadable Terraform audit checklist kit preview",
+        "Slide 4: Date/time lockup + Free Replay Registration CTA"
+      ],
+      "art_direction": "Crisp slate & signal-orange B2B editorial consistency"
+    },
+    {
+      "deliverable": "product_in_context",
+      "aspect_ratio": "16:9",
+      "layout": "Podcast/workshop broadcast studio desk anchored right-third with calm navy backdrop left",
+      "focal_zone": "Right-third crisp broadcast mic, dual screen diagram, and warm studio light",
+      "overlay_zone": "Left-half clean dark navy expanse for LinkedIn/display event banner text",
+      "art_direction": "Executive broadcast studio warmth and clarity"
+    },
+    {
+      "deliverable": "story_reels_cover",
+      "aspect_ratio": "9:16",
+      "layout": "Vertical speaker-to-diagram stack centered in middle 60% safe zone",
+      "safe_zone": "Deep navy slate top 15% and bottom 22%",
+      "art_direction": "Clean vertical spotlight framing speaker & architecture card"
+    },
+    {
+      "deliverable": "marketplace_hero_cutout",
+      "aspect_ratio": "1:1",
+      "layout": "Clean 3D workshop kit / blueprint workbook & badge card centered on pure #FFFFFF",
+      "background": "#FFFFFF opaque seamless",
+      "art_direction": "Crisp event pass + printed Terraform playbook render"
+    }
+  ],
+  "video_beat_structure": {
+    "pacing_bpm": 118,
+    "music_direction": "Focused modern documentary synth pulse with light crisp percussion",
+    "beats": [
+      {
+        "id": "s01",
+        "time_range": "00s-08s",
+        "duration_sec": 8,
+        "purpose": "Sales-pitch webinar fatigue hook + live teardown promise",
+        "visual_direction": "Generic slide deck snapping off to crisp live broadcast desk and terminal graph",
+        "soundscape": "Sharp screen-off click followed by focused studio pulse",
+        "line_template": "Tired of webinars that are secret sales pitches? Join {product_name}."
+      },
+      {
+        "id": "s02",
+        "time_range": "08s-18s",
+        "duration_sec": 10,
+        "purpose": "Live teardown & downloadable kit walkthrough",
+        "visual_direction": "Architecture topology zoom, live terminal query highlight, checklist kit preview",
+        "soundscape": "Subtle mechanical typing and clean UI highlight chimes",
+        "line_template": "{key_feature_0} gives your team real production fixes."
+      },
+      {
+        "id": "s03",
+        "time_range": "18s-26s",
+        "duration_sec": 8,
+        "purpose": "Async replay & team value payoff",
+        "visual_direction": "Presenter gesturing calmly at studio desk as replay badge appears cleanly",
+        "soundscape": "Confident studio room tone and resolving chord",
+        "line_template": "Attend live or grab the full replay with {brand_name}."
+      },
+      {
+        "id": "s04",
+        "time_range": "26s-30s",
+        "duration_sec": 4,
+        "purpose": "Registration CTA end-card",
+        "visual_direction": "Midnight slate card with signal-orange seat CTA",
+        "soundscape": "Crisp percussive confirmation tone",
+        "line_template": "{offer_cta}"
+      }
+    ]
+  }
+}

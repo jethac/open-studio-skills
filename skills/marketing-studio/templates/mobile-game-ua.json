@@ -1,0 +1,193 @@
+{
+  "slug": "mobile-game-ua",
+  "title": "Mobile Game Performance UA Pack",
+  "vertical": "Mobile Gaming User Acquisition",
+  "summary": "3-second fail/clutch playable hooks, thumb-zone HUD clarity, and high-velocity install conversion end-cards.",
+  "tags": ["mobile-game", "ua", "performance", "playable", "gaming"],
+  "brand": {
+    "name": "Bramblebyte Games",
+    "tagline": "Snap-tactical 90-second monster-merge defense built for one-handed portrait play.",
+    "category": "Mobile Game / Performance UA",
+    "domain": "bramblebyte.example",
+    "voice": {
+      "tone": "Kinetic, playful, instant-comprehension, zero filler",
+      "personality": ["Punchy", "Readable", "Addictive"],
+      "do": [
+        "Show a crystal-clear win/fail choice within the first 2 seconds",
+        "Keep every visual readable at tiny phone-feed thumbnail size (bold silhouettes, clean contrast)",
+        "Pair authentic core-loop gameplay hooks with honest store-page feature parity"
+      ],
+      "dont": [
+        "Never show fake puzzle mechanics absent from the actual game (no deceptive pin-pull bait)",
+        "Never put HUD buttons inside TikTok/Reels bottom 22% UI chrome",
+        "Avoid muddy dark-on-dark VFX that turn into visual mush on mobile screens"
+      ]
+    }
+  },
+  "product": {
+    "name": "Pocket Bastion: Merge Defense",
+    "summary": "Fast one-handed portrait lane defense where you drag-merge elemental turrets in 90-second waves to stop chaotic goblin sieges.",
+    "price_tier": "Free to Play (iOS & Android)",
+    "key_features": [
+      "Instant one-thumb drag-and-merge turret evolution mid-wave",
+      "90-second commuter waves with zero forced energy timers",
+      "36 elemental turret combos (frost-mortar, chain-tesla, magma-cannon)",
+      "Offline campaign mode works cleanly on subways and flights"
+    ],
+    "value_props": [
+      "Pure tactical merge rush with zero 5-minute guild tutorial walls",
+      "Works smoothly with one thumb in portrait orientation anywhere",
+      "Beat wave 10 in 90 seconds or test crazy frost-lightning builds"
+    ],
+    "proof_points": [
+      "4.8/5 across 14,000+ iOS & Android players",
+      "Zero forced stamina timers",
+      "Works 100% offline"
+    ],
+    "offer_cta": "Download Free & Defend Wave 10"
+  },
+  "palette": {
+    "primary": "#161B33",
+    "secondary": "#334785",
+    "accent": "#FFBE0B",
+    "surface": "#F0F4FF",
+    "ink": "#0D1021",
+    "muted": "#6D7899"
+  },
+  "target_personas": [
+    {
+      "name": "The Commuter Tactician",
+      "role": "Transit mobile gamer (20-40)",
+      "pain_points": [
+        "Fake-ad mobile games hide real gameplay behind 40 popups and stamina paywalls"
+      ],
+      "desired_outcome": "Instant 90-second offline portrait runs with real strategic merge choices",
+      "objection": "Looks like another pay-to-win stamina grinder",
+      "angle": "Zero forced energy timers + 100% offline play—real drag-merge tactics from wave one"
+    },
+    {
+      "name": "The Co-op / Synergy Builder",
+      "role": "Strategy & TD fan (18-35)",
+      "pain_points": [
+        "Idle games feel brainless after 10 minutes"
+      ],
+      "desired_outcome": "Crisp elemental turret combos where placement order decides the wave",
+      "objection": "Portrait TD games can feel cramped on smaller phones",
+      "angle": "Clean oversized turret tiles built strictly for one-thumb clarity"
+    },
+    {
+      "name": "The Midnight Wind-Down Player",
+      "role": "Casual puzzle-strategy player (25-48)",
+      "pain_points": [
+        "Landscape games force two hands and drain battery fast"
+      ],
+      "desired_outcome": "Snappy one-handed portrait waves before sleep",
+      "objection": "Worried about loud audio or invasive ads",
+      "angle": "4.8/5 across 14,000+ players praising clean portrait pacing"
+    }
+  ],
+  "compliance_guardrails": [
+    "All shown mechanics (drag-merge turrets, lane siege) must reflect genuine core-loop gameplay.",
+    "Never invent fake app-store award laurels or deceptive 'IQ 150 only' claims.",
+    "Keep portrait action centered in the middle 60% safe zone away from social feed overlays."
+  ],
+  "visual_art_direction": {
+    "style": "Vibrant stylized 3D tabletop diorama with high-contrast cel rims and crystal-clear silhouette readability",
+    "lighting": "Punchy overhead daylight key with electric gold & cyan spell-rim highlights against deep indigo stone",
+    "lens_and_framing": "High-angle 50mm isometric diorama tilt ensuring every turret & wave lane reads instantly",
+    "set_design": "Chunky stylized stone bastion tiles, glowing elemental crystals, crisp cartoon goblin silhouettes",
+    "color_grading": "Saturated cobalt shadows, crisp warm gold impact sparks, high-readability emerald/cyan accents",
+    "typography_notes": "Chunky outlined arcade display type for ultra-fast 1.5s mobile feed legibility"
+  },
+  "hook_formulas": {
+    "pain_hook": "Stop downloading fake puzzle ads—this actual wave-merge defense runs offline.",
+    "outcome_proof": "{proof_point} — merge frost + lightning turrets in 90-second portrait waves.",
+    "curiosity_offer": "Can a single Level-3 Tesla Merge stop a 50-goblin siege?"
+  },
+  "static_ad_recipes": [
+    {
+      "deliverable": "hero_poster",
+      "aspect_ratio": "4:5",
+      "layout": "Stylized portrait bastion diorama mid-siege with glowing golden merged mega-turret",
+      "focal_zone": "Lower two-thirds colorful tile grid and dynamic lightning arc",
+      "overlay_zone": "Upper-third deep indigo night sky for bold 4-word challenge hook",
+      "art_direction": "Toy-like chunky 3D diorama polish with crisp gold spell glow"
+    },
+    {
+      "deliverable": "paid_social_carousel",
+      "aspect_ratio": "1:1",
+      "layout": "4-slide clutch wave hook, merge tier combo, offline commute play, free install CTA",
+      "slide_flow": [
+        "Slide 1: 1-HP gate clutch defense frame",
+        "Slide 2: Level 1 + Level 1 -> Level 3 elemental turret evolution",
+        "Slide 3: Frost-mortar + chain-tesla combo wipeout",
+        "Slide 4: App icon badge + Free iOS/Android Download lockup"
+      ],
+      "art_direction": "High-saturation cobalt + gold arcade readability"
+    },
+    {
+      "deliverable": "product_in_context",
+      "aspect_ratio": "16:9",
+      "layout": "Hand holding portrait phone playing vivid wave battle right-third; blurred train window left",
+      "focal_zone": "Right-third crisp glowing smartphone screen with clear thumb drag",
+      "overlay_zone": "Left-half moody evening transit bokeh for zero-stamina headline",
+      "art_direction": "Real-world one-handed commuter play proof"
+    },
+    {
+      "deliverable": "story_reels_cover",
+      "aspect_ratio": "9:16",
+      "layout": "Full-screen portrait bastion siege battle centered in middle 60% safe zone",
+      "safe_zone": "Top 15% starry sky and bottom 22% dark moat clear of TikTok/Reels HUD",
+      "art_direction": "Dramatic vertical boss wave marching toward glowing turret line"
+    },
+    {
+      "deliverable": "marketplace_hero_cutout",
+      "aspect_ratio": "1:1",
+      "layout": "Hero golden lightning turret mascot figurine centered on pure #FFFFFF",
+      "background": "#FFFFFF opaque seamless",
+      "art_direction": "Chunky stylized 3D game character/turret collectible render"
+    }
+  ],
+  "video_beat_structure": {
+    "pacing_bpm": 138,
+    "music_direction": "Punchy playful synth-brass arcade groove with crisp combo chimes",
+    "beats": [
+      {
+        "id": "s01",
+        "time_range": "00s-08s",
+        "duration_sec": 8,
+        "purpose": "Near-breach clutch panic hook + merge save",
+        "visual_direction": "Gate at low health as goblin wave surges, snapping into bright golden turret merge",
+        "soundscape": "Urgent wooden gate thud snapping into electric merge power-up chime",
+        "line_template": "One second from losing the gate—until you merge {product_name}."
+      },
+      {
+        "id": "s02",
+        "time_range": "08s-18s",
+        "duration_sec": 10,
+        "purpose": "Drag-merge combo chain demonstration",
+        "visual_direction": "Thumb drag merge, frost wave freeze, chain lightning bounce clearing the lane",
+        "soundscape": "Crisp icy shatter, electric zap cascade, joyful coin pops",
+        "line_template": "{key_feature_0} turns tiny turrets into unstoppable combos."
+      },
+      {
+        "id": "s03",
+        "time_range": "18s-26s",
+        "duration_sec": 8,
+        "purpose": "One-handed victory payoff",
+        "visual_direction": "Player grinning on train holding phone one-handed as Victory banner pops",
+        "soundscape": "Upbeat fanfare brass burst and crisp victory chime",
+        "line_template": "Play ninety-second waves anywhere offline with {brand_name}."
+      },
+      {
+        "id": "s04",
+        "time_range": "26s-30s",
+        "duration_sec": 4,
+        "purpose": "Free install CTA end-card",
+        "visual_direction": "Cobalt end-card with bright gold install CTA",
+        "soundscape": "Crisp arcade coin finish",
+        "line_template": "{offer_cta}"
+      }
+    ]
+  }
+}

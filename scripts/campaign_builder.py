@@ -32,6 +32,7 @@ from typing import Any
 MAX_HTML_BYTES = 2 * 1024 * 1024
 HEX_COLOR_RE = re.compile(r"#(?:[0-9a-fA-F]{6}|[0-9a-fA-F]{3})\b")
 WHITESPACE_RE = re.compile(r"\s+")
+TEMPLATES_DIR = Path(__file__).resolve().parent.parent / "skills" / "marketing-studio" / "templates"
 
 DEFAULT_SAMPLE_BRIEF: dict[str, Any] = {
     "brand": {
@@ -535,6 +536,96 @@ def normalize_brief(raw: dict[str, Any], source_mode: str, source_path: str | No
     return base
 
 
+class _SafeFormatDict(dict):
+    """Fallback dict returning {key} when a template placeholder is missing."""
+
+    def __missing__(self, key: str) -> str:
+        return "{" + key + "}"
+
+
+def _safe_format(template_str: str, mapping: dict[str, str]) -> str:
+    return template_str.format_map(_SafeFormatDict(mapping))
+
+
+def load_templates_index() -> list[dict[str, Any]]:
+    """Load the curated template catalog from skills/marketing-studio/templates/index.json."""
+    index_path = TEMPLATES_DIR / "index.json"
+    if not index_path.is_file():
+        raise FileNotFoundError(f"Template index not found: {index_path}")
+    data = json.loads(index_path.read_text(encoding="utf-8"))
+    templates = data.get("templates")
+    if not isinstance(templates, list):
+        raise ValueError(f"Invalid template index format in {index_path}")
+    return templates
+
+
+def load_template_data(slug: str) -> dict[str, Any]:
+    """Load a curated campaign template JSON by slug."""
+    index_entries = load_templates_index()
+    valid_slugs = [entry["slug"] for entry in index_entries if "slug" in entry]
+    matched = next((entry for entry in index_entries if entry.get("slug") == slug), None)
+    if matched is None:
+        raise ValueError(f"Unknown template '{slug}'. Available templates: {', '.join(valid_slugs)}")
+    tpl_path = TEMPLATES_DIR / matched.get("file", f"{slug}.json")
+    if not tpl_path.is_file():
+        raise FileNotFoundError(f"Template file missing: {tpl_path}")
+    return json.loads(tpl_path.read_text(encoding="utf-8"))
+
+
+def merge_brief_over_template(
+    template_data: dict[str, Any],
+    override_brief: dict[str, Any] | None,
+    source_mode: str,
+    source_path: str | None = None,
+) -> dict[str, Any]:
+    """Merge optional --brief or --url extracted details cleanly over a curated template."""
+    merged = normalize_brief(template_data, source_mode=source_mode, source_path=source_path)
+
+    if override_brief:
+        if isinstance(override_brief.get("brand"), dict):
+            for k, v in override_brief["brand"].items():
+                if v is None:
+                    continue
+                if k == "voice" and isinstance(v, dict):
+                    merged["brand"].setdefault("voice", {})
+                    for vk, vv in v.items():
+                        if vv:
+                            merged["brand"]["voice"][vk] = vv
+                elif v != "":
+                    merged["brand"][k] = v
+
+        if isinstance(override_brief.get("product"), dict):
+            for k, v in override_brief["product"].items():
+                if v is not None and v != "" and v != []:
+                    merged["product"][k] = v
+
+        if isinstance(override_brief.get("palette"), dict):
+            for k, v in override_brief["palette"].items():
+                if v is not None and v != "" and v != []:
+                    merged["palette"][k] = v
+
+        if isinstance(override_brief.get("target_personas"), list) and override_brief["target_personas"]:
+            merged["target_personas"] = override_brief["target_personas"]
+        if isinstance(override_brief.get("compliance_guardrails"), list) and override_brief["compliance_guardrails"]:
+            merged["compliance_guardrails"] = override_brief["compliance_guardrails"]
+        if isinstance(override_brief.get("source"), dict):
+            merged["source"] = dict(override_brief["source"])
+            merged["source"]["mode"] = source_mode
+
+    merged["source"]["template"] = template_data.get("slug", "")
+    merged["source"]["template_vertical"] = template_data.get("vertical", "")
+    merged["template_meta"] = {
+        "slug": template_data.get("slug", ""),
+        "title": template_data.get("title", ""),
+        "vertical": template_data.get("vertical", ""),
+        "visual_art_direction": template_data.get("visual_art_direction", {}),
+        "hook_formulas": template_data.get("hook_formulas", {}),
+        "static_ad_recipes": template_data.get("static_ad_recipes", []),
+        "video_beat_structure": template_data.get("video_beat_structure", {}),
+    }
+    return merged
+
+
 def build_image_prompts(
     brief: dict[str, Any],
     out_dir: Path,
@@ -561,6 +652,31 @@ def build_image_prompts(
     no_text_clause = "No gibberish text, no fake watermarks, no extra unrequested props."
 
     assets_dir = out_dir / "assets"
+    tpl_meta = brief.get("template_meta") or {}
+    art_dir = tpl_meta.get("visual_art_direction") or {}
+    art_suffix = ""
+    if art_dir:
+        parts = [
+            art_dir.get("lighting", ""),
+            art_dir.get("lens_and_framing", ""),
+            art_dir.get("set_design", ""),
+        ]
+        joined = "; ".join(p for p in parts if p)
+        if joined:
+            art_suffix = f" Art direction: {joined}."
+    recipe_map = {
+        r.get("deliverable"): r
+        for r in tpl_meta.get("static_ad_recipes", [])
+        if isinstance(r, dict) and r.get("deliverable")
+    }
+
+    def recipe_note(deliverable_key: str) -> str:
+        rec = recipe_map.get(deliverable_key)
+        if not rec:
+            return ""
+        bits = [rec.get("layout", ""), rec.get("art_direction", "")]
+        text = " — ".join(b for b in bits if b)
+        return f" Template recipe: {text}." if text else ""
 
     specs: list[dict[str, Any]] = [
         {
@@ -574,7 +690,8 @@ def build_image_prompts(
                 f"{fidelity_clause}"
                 f"Placed on a tactile architectural plinth in warm matte {surface} tones with subtle {primary} shadow depth "
                 f"and {accent} warm rim highlights. Soft directional studio key light from camera-left casting crisp contact shadows. "
-                f"Shot on 85mm f/2.8 medium-format lens, generous clean upper-third negative space reserved for headline typography. "
+                f"Shot on 85mm f/2.8 medium-format lens, generous clean upper-third negative space reserved for headline typography."
+                f"{recipe_note('hero_poster')}{art_suffix} "
                 f"{no_text_clause}"
             ),
         },
@@ -643,7 +760,7 @@ def build_image_prompts(
                 f"{fidelity_clause}"
                 f"Product anchored on the right third of a natural wood and brushed stone tabletop with curated supporting props echoing {secondary} "
                 f"and {accent} palette accents, leaving the left half calm and softly out-of-focus for web hero typography. "
-                f"Golden-hour side light, 35mm cinema lens, rich tonal depth. {no_text_clause}"
+                f"Golden-hour side light, 35mm cinema lens, rich tonal depth.{recipe_note('product_in_context')}{art_suffix} {no_text_clause}"
             ),
         },
         {
@@ -656,7 +773,8 @@ def build_image_prompts(
                 f"Vertical 9:16 mobile Story and Reels cover artwork featuring {prod_name} centered in the safe middle 60% zone. "
                 f"{fidelity_clause}"
                 f"Dynamic low-angle studio composition on a gradient {primary} to {secondary} seamless backdrop with crisp {accent} rim lighting "
-                f"and clean negative space in the top 15% and bottom 22% to stay completely clear of Reels/TikTok UI chrome. {no_text_clause}"
+                f"and clean negative space in the top 15% and bottom 22% to stay completely clear of Reels/TikTok UI chrome."
+                f"{recipe_note('story_reels_cover')}{art_suffix} {no_text_clause}"
             ),
         },
         {
@@ -747,17 +865,70 @@ def build_video_manifest_9x16(
 
     # Word ceilings enforced by open-cinema-skills/scripts/validate_manifest.py:
     # floor(2.5 * max(1.0, dur - 1.5)) -> 8s: 16 words, 10s: 21 words
-    hook_line = _trim_words(
-        f"Still settling for watered-down routines? Meet {prod_name} from {brand_name}.",
-        15,
+    tpl_meta = brief.get("template_meta") or {}
+    beat_struct = tpl_meta.get("video_beat_structure") or {}
+    beat_map = {
+        b.get("id"): b
+        for b in beat_struct.get("beats", [])
+        if isinstance(b, dict) and b.get("id")
+    }
+    proof_points = product.get("proof_points") or features
+    fmt_ctx = {
+        "brand_name": brand_name,
+        "product_name": prod_name,
+        "key_feature_0": features[0],
+        "proof_point_0": proof_points[0],
+        "offer_cta": product.get("offer_cta", f"Shop {brand_name}"),
+    }
+
+    raw_hook = (
+        _safe_format(beat_map["s01"]["line_template"], fmt_ctx)
+        if "s01" in beat_map and beat_map["s01"].get("line_template")
+        else f"Still settling for watered-down routines? Meet {prod_name} from {brand_name}."
     )
-    demo_line = _trim_words(
-        f"Watch how {features[0]} delivers {value_props[0]} in seconds.",
-        19,
+    raw_demo = (
+        _safe_format(beat_map["s02"]["line_template"], fmt_ctx)
+        if "s02" in beat_map and beat_map["s02"].get("line_template")
+        else f"Watch how {features[0]} delivers {value_props[0]} in seconds."
     )
-    proof_line = _trim_words(
-        f"Cleaner finish, zero guesswork, built for daily results with {brand_name}.",
-        15,
+    raw_proof = (
+        _safe_format(beat_map["s03"]["line_template"], fmt_ctx)
+        if "s03" in beat_map and beat_map["s03"].get("line_template")
+        else f"Cleaner finish, zero guesswork, built for daily results with {brand_name}."
+    )
+
+    hook_line = _trim_words(raw_hook, 15)
+    demo_line = _trim_words(raw_demo, 19)
+    proof_line = _trim_words(raw_proof, 15)
+
+    bpm = beat_struct.get("pacing_bpm", 118)
+    music_dir = beat_struct.get(
+        "music_direction",
+        f"Punchy minimal percussion pulse at {bpm} BPM",
+    )
+    s01_vis = beat_map.get("s01", {}).get(
+        "visual_direction",
+        "Vertical 9:16 commercial close-up of a cluttered, frustrating everyday setup under cool overcast light",
+    )
+    s01_snd = beat_map.get("s01", {}).get(
+        "soundscape",
+        "Subtle room tone transitions cleanly into a crisp tactile snap as the product appears.",
+    )
+    s02_vis = beat_map.get("s02", {}).get(
+        "visual_direction",
+        "3 rhythmic close-ups highlighting precision mechanism and tactile finish",
+    )
+    s02_snd = beat_map.get("s02", {}).get(
+        "soundscape",
+        "Crisp material handling and soft ambient studio stillness.",
+    )
+    s03_vis = beat_map.get("s03", {}).get(
+        "visual_direction",
+        "Sunlit 9:16 lifestyle medium shot as a satisfied user lifts product into frame",
+    )
+    s03_snd = beat_map.get("s03", {}).get(
+        "soundscape",
+        "Soft natural room ambiance and relaxed breath.",
     )
 
     shots: list[dict[str, Any]] = [
@@ -776,13 +947,13 @@ def build_video_manifest_9x16(
             "title_card": None,
             "prompt": (
                 f"{align_prefix()}"
-                f"integrated_multimodal_description: [Shot 1] Vertical 9:16 commercial close-up of a cluttered, frustrating everyday setup "
-                f"under cool overcast light; the camera executes a fast push-in with small amplitude as a crisp creative director in casual studio attire, "
+                f"integrated_multimodal_description: [Shot 1] {s01_vis}; "
+                f"the camera executes a fast push-in with small amplitude as a crisp creative director in casual studio attire, "
                 f"speaking in a warm, energetic voice (S1), says <d>[English] {hook_line}</d> "
                 f"[Shot 2] At 00:03.200, the frame snaps cleanly to {prod_name} resting on a sculpted plinth lit with warm {accent} rim glow, "
                 f"camera locked steady with crisp label legibility.\n\n"
-                f"overall_soundscape: Subtle room tone transitions cleanly into a crisp tactile snap and resonant ceramic placement click as the product appears.\n\n"
-                f"non_diegetic_music: Punchy minimal percussion pulse at 118 BPM enters softly under the hook and tightens on the reveal cut."
+                f"overall_soundscape: {s01_snd}\n\n"
+                f"non_diegetic_music: {music_dir} ({bpm} BPM) enters softly under the hook and tightens on the reveal cut."
             ),
         },
         {
@@ -799,13 +970,13 @@ def build_video_manifest_9x16(
             "hud": None,
             "title_card": None,
             "prompt": (
-                f"integrated_multimodal_description: [Shot 1] Macro 9:16 overhead shot demonstrating {prod_name} in hands-on action; "
+                f"integrated_multimodal_description: [Shot 1] Macro 9:16 overhead shot demonstrating {prod_name} ({s02_vis}); "
                 f"natural daylight catches authentic material texture while (S1) says in an off-screen voiceover "
                 f"<d>[English] {demo_line}</d> The on-screen hands operate smoothly without any character lips visible. "
                 f"[Shot 2] At 00:03.500, camera cuts to a tight three-quarter product glide with slow tracking and small amplitude highlighting precision details. "
                 f"[Shot 3] At 00:07.000, rapid side-angle payoff shows the finished result settling cleanly into frame.\n\n"
-                f"overall_soundscape: Crisp material handling, smooth pour or mechanical click, and soft ambient studio stillness.\n\n"
-                f"non_diegetic_music: Warm bassline joins the minimalist percussion groove, building steady forward momentum across all three demo beats."
+                f"overall_soundscape: {s02_snd}\n\n"
+                f"non_diegetic_music: {music_dir} builds steady forward momentum across all three demo beats."
             ),
         },
         {
@@ -822,11 +993,11 @@ def build_video_manifest_9x16(
             "hud": None,
             "title_card": None,
             "prompt": (
-                f"integrated_multimodal_description: [Shot 1] Sunlit 9:16 lifestyle medium shot on a clean modern counter as a satisfied user "
+                f"integrated_multimodal_description: [Shot 1] {s03_vis} as a satisfied user "
                 f"lifts {prod_name} into frame with natural smile and relaxed posture, (S1) saying <d>[English] {proof_line}</d> "
                 f"[Shot 2] At 00:04.200, camera glides with slow orbit and small amplitude around the hero product framed cleanly in the center safe zone "
                 f"with warm {accent} practical backlight.\n\n"
-                f"overall_soundscape: Soft natural morning room ambiance, gentle glass or surface contact, and relaxed breath.\n\n"
+                f"overall_soundscape: {s03_snd}\n\n"
                 f"non_diegetic_music: Uplifting melodic chord swell resolves cleanly into an expectant final bar."
             ),
         },
@@ -881,24 +1052,48 @@ def build_ad_copy_matrix(brief: dict[str, Any]) -> dict[str, Any]:
     personas = brief.get("target_personas") or []
     pain = personas[0]["pain_points"][0] if personas and personas[0].get("pain_points") else "daily friction and compromise"
 
+    hook_formulas = (brief.get("template_meta") or {}).get("hook_formulas") or {}
+    fmt_ctx = {
+        "brand_name": brand_name,
+        "product_name": prod_name,
+        "proof_point": proof[0],
+        "key_feature_short": features[0].split(" with ")[0][:48],
+    }
+
+    pain_hook = (
+        _safe_format(hook_formulas["pain_hook"], fmt_ctx)
+        if hook_formulas.get("pain_hook")
+        else f"Tired of {pain.lower().rstrip('.')}?"
+    )
+    proof_hook = (
+        _safe_format(hook_formulas["outcome_proof"], fmt_ctx)
+        if hook_formulas.get("outcome_proof")
+        else f"{proof[0]}. Zero guesswork."
+    )
+    curiosity_hook = (
+        _safe_format(hook_formulas["curiosity_offer"], fmt_ctx)
+        if hook_formulas.get("curiosity_offer")
+        else f"Why buyers are switching to {brand_name} this week."
+    )
+
     variants = {
         "A_pain_hook": {
             "angle": "Pain-Point Contrast",
-            "hook_core": f"Tired of {pain.lower().rstrip('.')}?",
+            "hook_core": pain_hook,
             "body_core": f"{prod_name} solves it with {features[0].lower().rstrip('.')}. {value_props[0]}",
-            "headline": f"Upgrade From {brand_name}",
+            "headline": f"Upgrade With {brand_name}",
             "cta": "Shop Now",
         },
         "B_outcome_proof": {
             "angle": "Outcome & Concrete Proof",
-            "hook_core": f"{proof[0]}. Zero guesswork.",
+            "hook_core": proof_hook,
             "body_core": f"{summary} Built with {features[0].lower().rstrip('.')}.",
             "headline": f"{brand_name}: Built For Results",
             "cta": "Learn More",
         },
         "C_curiosity_offer": {
             "angle": "Curiosity + Direct Offer",
-            "hook_core": f"Why buyers are switching to {brand_name} this week.",
+            "hook_core": curiosity_hook,
             "body_core": f"{value_props[0]} {offer_cta}.",
             "headline": offer_cta[:40],
             "cta": "Claim Offer",
@@ -1063,6 +1258,21 @@ def render_campaign_board_html(
         t_cursor = t_end
 
     guardrails_html = "".join(f"<li>{esc(g)}</li>" for g in brief.get("compliance_guardrails", []))
+    tpl_meta = brief.get("template_meta") or {}
+    tpl_badge_html = (
+        f'<span class="pill">Template: {esc(tpl_meta["slug"])}</span>'
+        if tpl_meta.get("slug")
+        else ""
+    )
+    art_dir = tpl_meta.get("visual_art_direction") or {}
+    art_section_html = ""
+    if art_dir:
+        art_cards = "".join(
+            f'<div class="card"><h3>{esc(k.replace("_", " ").title())}</h3><p class="muted">{esc(str(v))}</p></div>'
+            for k, v in art_dir.items()
+            if v
+        )
+        art_section_html = f'<h2>7. Template Art Direction ({esc(tpl_meta.get("vertical", "Curated"))})</h2><div class="grid">{art_cards}</div>'
 
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -1150,6 +1360,7 @@ def render_campaign_board_html(
           <span class="pill accent-pill">Open Marketing Studio</span>
           <span class="pill">{esc(brand.get("category", "Campaign"))}</span>
           <span class="pill">Source: {esc(brief.get("source", {}).get("mode", "brief"))}</span>
+          {tpl_badge_html}
         </div>
         <h1>{esc(brand["name"])} — {esc(product["name"])}</h1>
         <p class="tagline">{esc(brand.get("tagline", ""))}</p>
@@ -1184,6 +1395,7 @@ def render_campaign_board_html(
 
     <h2>6. Compliance &amp; Brand Guardrails</h2>
     <ul class="guardrails">{guardrails_html}</ul>
+    {art_section_html}
   </div>
 </body>
 </html>
@@ -1194,7 +1406,16 @@ def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
         description="Build a unified brand kit and multi-format ad campaign workspace."
     )
-    source_group = parser.add_mutually_exclusive_group(required=True)
+    parser.add_argument(
+        "--list-templates",
+        action="store_true",
+        help="List all curated vertical marketing templates and exit.",
+    )
+    parser.add_argument(
+        "--template",
+        help="Curated vertical template slug (use alone or merge with --brief / --url).",
+    )
+    source_group = parser.add_mutually_exclusive_group(required=False)
     source_group.add_argument("--brief", type=Path, help="Path to input brand/product brief JSON.")
     source_group.add_argument("--url", help="Public HTTP/HTTPS brand or product landing page URL.")
     source_group.add_argument(
@@ -1202,7 +1423,7 @@ def parse_args() -> argparse.Namespace:
         action="store_true",
         help="Use the built-in zero-network sample brief for offline testing.",
     )
-    parser.add_argument("--out", type=Path, required=True, help="Output campaign directory.")
+    parser.add_argument("--out", type=Path, help="Output campaign directory.")
     parser.add_argument(
         "--offline",
         action="store_true",
@@ -1214,29 +1435,79 @@ def parse_args() -> argparse.Namespace:
         help="Optional product reference image path wired into image_prompts.json and video_manifest_9x16.json.",
     )
     parser.add_argument("--timeout", type=int, default=15, help="URL fetch timeout in seconds (default: 15).")
-    return parser.parse_args()
+    parser.add_argument("--json", action="store_true", help="Print JSON output when listing templates.")
+    args = parser.parse_args()
+
+    if not args.list_templates:
+        if not args.out:
+            parser.error("--out is required unless --list-templates is specified.")
+        if not (args.template or args.brief or args.url or args.sample_brief):
+            parser.error("Provide one of --template, --brief, --url, or --sample-brief (or --list-templates).")
+    return args
+
+
+def print_templates_catalog(as_json: bool = False) -> None:
+    templates = load_templates_index()
+    if as_json:
+        print(json.dumps({"count": len(templates), "templates": templates}, indent=2, ensure_ascii=False))
+        return
+    print(f"Open Marketing Studio — {len(templates)} Curated Vertical Templates:\n")
+    for idx, tpl in enumerate(templates, start=1):
+        slug = tpl.get("slug", "")
+        vertical = tpl.get("vertical", "")
+        summary = tpl.get("summary", "")
+        print(f"  {idx:2d}. {slug:<20} [{vertical}]")
+        print(f"      {summary}")
+    print("\nUsage:")
+    print("  python scripts/campaign_builder.py --template <slug> --out outputs/campaign")
+    print("  python scripts/campaign_builder.py --template <slug> --brief my_brief.json --out outputs/campaign")
 
 
 def main() -> int:
     args = parse_args()
+    if args.list_templates:
+        print_templates_catalog(as_json=args.json)
+        return 0
+
     out_dir = args.out.expanduser().resolve()
     out_dir.mkdir(parents=True, exist_ok=True)
     (out_dir / "assets").mkdir(parents=True, exist_ok=True)
 
+    template_data = load_template_data(args.template) if args.template else None
+    override_brief: dict[str, Any] | None = None
+    source_mode = "template"
+    source_path: str | None = None
+
     if args.sample_brief:
-        brief = normalize_brief(DEFAULT_SAMPLE_BRIEF, source_mode="sample-brief")
+        override_brief = json.loads(json.dumps(DEFAULT_SAMPLE_BRIEF))
+        source_mode = "template+sample-brief" if template_data else "sample-brief"
     elif args.brief:
         brief_path = args.brief.expanduser().resolve()
         if not brief_path.is_file():
             raise FileNotFoundError(f"Brief JSON not found: {brief_path}")
-        raw_brief = json.loads(brief_path.read_text(encoding="utf-8"))
-        brief = normalize_brief(raw_brief, source_mode="brief", source_path=str(brief_path))
-    else:
+        override_brief = json.loads(brief_path.read_text(encoding="utf-8"))
+        source_mode = "template+brief" if template_data else "brief"
+        source_path = str(brief_path)
+    elif args.url:
         if args.offline:
-            brief = synthesize_offline_url_brief(args.url)
+            override_brief = synthesize_offline_url_brief(args.url)
+            source_mode = "template+url-offline" if template_data else "url-offline"
         else:
             raw_html = fetch_url_html(args.url, timeout=args.timeout)
-            brief = normalize_brief(extract_brief_from_html(args.url, raw_html), source_mode="url")
+            override_brief = extract_brief_from_html(args.url, raw_html)
+            source_mode = "template+url" if template_data else "url"
+
+    if template_data is not None:
+        brief = merge_brief_over_template(
+            template_data,
+            override_brief=override_brief,
+            source_mode=source_mode,
+            source_path=source_path,
+        )
+    elif override_brief is not None:
+        brief = normalize_brief(override_brief, source_mode=source_mode, source_path=source_path)
+    else:
+        brief = normalize_brief(DEFAULT_SAMPLE_BRIEF, source_mode="sample-brief")
 
     ref_str = str(args.reference.expanduser().resolve()) if args.reference else None
 
@@ -1264,6 +1535,7 @@ def main() -> int:
         "brand": brief["brand"]["name"],
         "product": brief["product"]["name"],
         "source_mode": brief["source"]["mode"],
+        "template": args.template or None,
         "out_dir": str(out_dir),
         "image_jobs": len(image_prompts["jobs"]),
         "video_duration_sec": video_manifest["target_duration_sec"],

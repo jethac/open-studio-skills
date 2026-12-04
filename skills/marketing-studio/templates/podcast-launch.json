@@ -1,0 +1,193 @@
+{
+  "slug": "podcast-launch",
+  "title": "Creator Media & Podcast Trailer Pack",
+  "vertical": "Creator Media & Audio Shows",
+  "summary": "Studio condenser mic intimacy, provocative episode clip hooks, and multi-platform follow/subscribe cover art.",
+  "tags": ["podcast", "media", "creator", "audio", "trailer"],
+  "brand": {
+    "name": "Signal & Craft",
+    "tagline": "Unscripted 35-minute conversations with founders who built weird, durable companies.",
+    "category": "Creator Media / Podcast Launch",
+    "domain": "signalandcraft.example",
+    "voice": {
+      "tone": "Intimate, curious, sharp-edged, anti-PR-script",
+      "personality": ["Candid", "Warm", "Unfiltered"],
+      "do": [
+        "Open with a real counter-intuitive quote or specific moment from Episode 1",
+        "Make episode runtime, cadence (bi-weekly Tuesdays), and platforms crystal clear",
+        "Keep cover typography bold enough to read at 120x120px podcast-app thumbnail size"
+      ],
+      "dont": [
+        "Never invent celebrity guests, download milestones, or chart rankings absent from the brief",
+        "Avoid generic 'inspiring journey' descriptions—state the exact tension or story",
+        "Never bury the show title beneath busy microphone clutter"
+      ]
+    }
+  },
+  "product": {
+    "name": "Signal & Craft — Season 01 (8 Episodes)",
+    "summary": "Eight-part documentary-style interview show unpacking the messy technical pivots, pricing mistakes, and quiet wins behind independent studios.",
+    "price_tier": "Free on Apple, Spotify & YouTube",
+    "key_features": [
+      "Tight 35-minute edited episodes—zero meandering 2-hour small talk",
+      "Full 4K multi-cam video edition on YouTube + lossless audio feed",
+      "Show-notes teardown links & exact revenue/architecture artifacts",
+      "New episode every Tuesday morning starting this week"
+    ],
+    "value_props": [
+      "Hear the unvarnished tradeoffs founders never post on LinkedIn",
+      "Finish an entire deep-dive episode on a single morning walk or commute",
+      "Watch full studio video or listen audio-only wherever you subscribe"
+    ],
+    "proof_points": [
+      "8 deeply researched Season 01 episodes",
+      "35-minute zero-filler runtime",
+      "Available free in video & audio feeds"
+    ],
+    "offer_cta": "Follow Season 01 — Trailer & Ep 01 Live"
+  },
+  "palette": {
+    "primary": "#141115",
+    "secondary": "#4A2545",
+    "accent": "#F43F5E",
+    "surface": "#FAF7F5",
+    "ink": "#0F0C10",
+    "muted": "#7C727A"
+  },
+  "target_personas": [
+    {
+      "name": "The Commuter Builder",
+      "role": "Indie Maker / Product Engineer (24-40)",
+      "pain_points": [
+        "Three-hour rambling podcasts waste 90 minutes on sponsors and small talk"
+      ],
+      "desired_outcome": "Tight 35-minute tactical stories with real numbers and zero fluff",
+      "objection": "Another generic founder interview show?",
+      "angle": "Edited like a 35-minute audio documentary—zero filler, real artifacts in show notes"
+    },
+    {
+      "name": "The Creative Studio Founder",
+      "role": "Small agency / studio owner (28-46)",
+      "pain_points": [
+        "Tired of sanitized growth-hacker clichés that ignore real creative craft"
+      ],
+      "desired_outcome": "Honest stories about pricing, creative blocks, and staying independent",
+      "objection": "Prefers watching video clips over plain audio",
+      "angle": "Shot in warm 4K dual-camera studio lighting on YouTube alongside audio"
+    },
+    {
+      "name": "The Morning Walk Listener",
+      "role": "Curious operator (25-50)",
+      "pain_points": [
+        "Hard to tell which new shows actually ship consistently"
+      ],
+      "desired_outcome": "Complete 8-episode Season 01 ready to binge or follow weekly",
+      "objection": "Shows often quit after Episode 3",
+      "angle": "All 8 Season 01 episodes recorded and dropping every Tuesday"
+    }
+  ],
+  "compliance_guardrails": [
+    "Only cite episode counts, release schedule, guest categories, and platforms verified in the brief.",
+    "Ensure square 1:1 cover artwork remains cleanly legible when scaled down to mobile app icon sizes.",
+    "Keep top 15% and bottom 22% clear in vertical trailer clips for burnt-in podcast captions."
+  ],
+  "visual_art_direction": {
+    "style": "Warm late-night broadcast studio intimacy with dramatic crimson-amber practical neon edge",
+    "lighting": "Warm tungsten key light on host/mic paired with moody plum-crimson studio rim separation",
+    "lens_and_framing": "50mm f/1.8 intimate studio close-up; crisp broadcast condenser mic silhouette",
+    "set_design": "Acoustic ribbed wood slat wall, broadcast arm + dynamic mic, warm desk lamp, vinyl texture",
+    "color_grading": "Rich aubergine-black shadows, warm film skin tones, punchy coral-crimson accent glow",
+    "typography_notes": "Bold high-contrast condensed grotesque show logo + crisp episode badge"
+  },
+  "hook_formulas": {
+    "pain_hook": "Stop wasting two hours on podcasts that take 40 minutes to get to the point.",
+    "outcome_proof": "{proof_point} — raw unscripted founder stories edited down to pure signal.",
+    "curiosity_offer": "What really happened the week our studio nearly ran out of cash—hear it on {product_name}."
+  },
+  "static_ad_recipes": [
+    {
+      "deliverable": "hero_poster",
+      "aspect_ratio": "4:5",
+      "layout": "Host leaning toward dynamic broadcast mic in warm wooden acoustic booth",
+      "focal_zone": "Lower two-thirds studio mic & intimate editorial portrait",
+      "overlay_zone": "Upper-third deep plum shadow for bold podcast cover lockup",
+      "art_direction": "Warm coral-crimson rim light carving microphone grille and profile"
+    },
+    {
+      "deliverable": "paid_social_carousel",
+      "aspect_ratio": "1:1",
+      "layout": "4-slide provocative quote hook, studio setup, episode list, follow-now CTA",
+      "slide_flow": [
+        "Slide 1: Studio mic close-up + bold Episode 01 tension hook",
+        "Slide 2: Dual-camera studio table conversation still",
+        "Slide 3: Clean 3-episode teaser card preview",
+        "Slide 4: Official 1:1 Podcast Cover + Spotify/Apple/YouTube Follow CTA"
+      ],
+      "art_direction": "Cohesive warm plum, wood-slat, and coral-rose studio grade"
+    },
+    {
+      "deliverable": "product_in_context",
+      "aspect_ratio": "16:9",
+      "layout": "Wide two-person studio conversation table anchored right-third; dark wood slats left",
+      "focal_zone": "Right-third candid host-guest exchange with warm desk lamp",
+      "overlay_zone": "Left-half moody studio paneling for YouTube banner & show tagline",
+      "art_direction": "Cinematic late-night talk-show documentary warmth"
+    },
+    {
+      "deliverable": "story_reels_cover",
+      "aspect_ratio": "9:16",
+      "layout": "Tight 9:16 studio mic reaction portrait centered in middle 60% safe zone",
+      "safe_zone": "Clean dark acoustic wall top 15% and caption space bottom 22%",
+      "art_direction": "Crisp broadcast intimacy tailored for animated waveform captions"
+    },
+    {
+      "deliverable": "marketplace_hero_cutout",
+      "aspect_ratio": "1:1",
+      "layout": "Minimalist vinyl/press-kit cover card & studio emblem on pure #FFFFFF",
+      "background": "#FFFFFF opaque seamless",
+      "art_direction": "Crisp square podcast artwork sleeve presentation"
+    }
+  ],
+  "video_beat_structure": {
+    "pacing_bpm": 120,
+    "music_direction": "Moody Rhodes electric piano pulse with crisp lo-fi snare and vinyl warmth",
+    "beats": [
+      {
+        "id": "s01",
+        "time_range": "00s-08s",
+        "duration_sec": 8,
+        "purpose": "Provocative cold-open quote hook",
+        "visual_direction": "Intimate close-up of host leaning into broadcast mic under warm coral rim light",
+        "soundscape": "Warm close-mic vocal presence over subtle room stillness",
+        "line_template": "Most founder interviews hide the real mistakes. Welcome to {product_name}."
+      },
+      {
+        "id": "s02",
+        "time_range": "08s-18s",
+        "duration_sec": 10,
+        "purpose": "Rapid multi-cam studio chemistry & show format",
+        "visual_direction": "3 quick dual-cam cuts: candid laugh, scribbled notebook sketch, waveform pulse",
+        "soundscape": "Natural studio mic breath, pen scratch, crisp Rhodes chord transition",
+        "line_template": "{key_feature_0} brings candid craft stories without filler."
+      },
+      {
+        "id": "s03",
+        "time_range": "18s-26s",
+        "duration_sec": 8,
+        "purpose": "Weekly cadence & video/audio availability",
+        "visual_direction": "Wide studio shot pulling back smoothly as warm lamp glows behind guests",
+        "soundscape": "Warm vinyl crackle and resolving melodic synth swell",
+        "line_template": "New episodes every Tuesday from {brand_name}."
+      },
+      {
+        "id": "s04",
+        "time_range": "26s-30s",
+        "duration_sec": 4,
+        "purpose": "Follow & Subscribe CTA end-card",
+        "visual_direction": "Deep plum-black card with crimson subscribe CTA",
+        "soundscape": "Clean resonant broadcast chime",
+        "line_template": "{offer_cta}"
+      }
+    ]
+  }
+}

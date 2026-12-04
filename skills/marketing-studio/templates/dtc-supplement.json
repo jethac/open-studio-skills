@@ -1,0 +1,194 @@
+{
+  "slug": "dtc-supplement",
+  "title": "Functional Nutrition & Daily Supplement",
+  "vertical": "Wellness & Functional Nutrition",
+  "summary": "Clinical-minimalist apothecary aesthetic, bioavailable dose transparency, and structure/function-compliant copy guardrails.",
+  "tags": ["supplement", "nutrition", "wellness", "dtc", "health"],
+  "brand": {
+    "name": "Valen Lab",
+    "tagline": "Chelated magnesium glycinate & L-theanine night powder for calm evening wind-down.",
+    "category": "Wellness / Functional Supplement DTC",
+    "domain": "valenlab.example",
+    "voice": {
+      "tone": "Transparent, calm, science-literate, compliant",
+      "personality": ["Clinical-Clean", "Measured", "Trustworthy"],
+      "do": [
+        "State exact elemental milligram doses, form bioavailability, and third-party batch testing",
+        "Frame benefits strictly as gentle support for normal relaxation, sleep hygiene, or focus",
+        "Keep serving rituals tactile (warm ceramic mug, unflavored dissolve, travel stick)"
+      ],
+      "dont": [
+        "NEVER make FDA disease claims ('cures insomnia', 'treats anxiety', 'replaces prescription meds')",
+        "Never invent NSF/USP seals or clinical trial statistics not supplied in the brief",
+        "Never obscure supplement facts typography or alter jar/pouch silhouette"
+      ]
+    }
+  },
+  "product": {
+    "name": "Valen Rest+ Magnesium Glycinate Powder (30 Servings)",
+    "summary": "Clean evening drink mix delivering 300mg elemental magnesium bisglycinate and 200mg Suntheanine L-theanine with zero melatonin, sugar, or artificial dyes.",
+    "price_tier": "$36 / 30-day jar ($30 Subscribe)",
+    "key_features": [
+      "300mg elemental chelated magnesium bisglycinate (gentle on digestion)",
+      "200mg L-theanine + 50mg tart cherry extract—zero melatonin grogginess",
+      "100% third-party heavy-metal & potency tested per batch",
+      "Crisp natural yuzu-chamomile flavor dissolves clear in warm or cold water"
+    ],
+    "value_props": [
+      "Unwind smoothly at night without next-morning melatonin hangover",
+      "Zero proprietary blends—every milligram listed transparently on the front",
+      "Gentle non-laxative glycinate form safe for nightly evening rituals"
+    ],
+    "proof_points": [
+      "300mg elemental magnesium + 200mg L-theanine",
+      "Zero melatonin, zero added sugar, zero dyes",
+      "4.8/5 across 2,100+ nightly ritual subscribers"
+    ],
+    "offer_cta": "Try 30 Nights Risk-Free — Free Brass Scoop"
+  },
+  "palette": {
+    "primary": "#1C2526",
+    "secondary": "#4B636E",
+    "accent": "#C99A5B",
+    "surface": "#F4F2ED",
+    "ink": "#141A1B",
+    "muted": "#6F7879"
+  },
+  "target_personas": [
+    {
+      "name": "The Melatonin Dropout",
+      "role": "Busy professional (26-44)",
+      "pain_points": [
+        "Melatonin gummies leave them groggy at 7am and trigger vivid groggy mornings",
+        "Magnesium oxide pills upset their stomach"
+      ],
+      "desired_outcome": "Calm evening wind-down ritual with clear 7am alertness",
+      "objection": "Tired of chalky magnesium powders that clump at the bottom",
+      "angle": "Melatonin-free chelated bisglycinate dissolves clear in warm water with zero chalk"
+    },
+    {
+      "name": "The Transparent Label Skeptic",
+      "role": "Quantified-health buyer (28-48)",
+      "pain_points": [
+        "Supplement brands hide underdosed dust behind 'proprietary blends'"
+      ],
+      "desired_outcome": "Exact elemental mg doses + third-party batch testing peace of mind",
+      "objection": "How do I know it's actually 300mg elemental vs compound weight?",
+      "angle": "300mg true elemental magnesium printed plainly—zero proprietary blends"
+    },
+    {
+      "name": "The Evening Routine Builder",
+      "role": "Mindful wellness consumer (24-40)",
+      "pain_points": [
+        "Late-night scrolling keeps nervous system wired past bedtime"
+      ],
+      "desired_outcome": "Screen-free warm mug ritual that signals wind-down",
+      "objection": "Doesn't want sugary hot chocolate before bed",
+      "angle": "Crisp yuzu-chamomile tea-like finish with 0g sugar"
+    }
+  ],
+  "compliance_guardrails": [
+    "Strictly use structure/function wording ('supports calm relaxation', 'melatonin-free wind-down'); zero disease or cure claims.",
+    "Include exact brief doses only; never fabricate clinical percentages or medical endorsements.",
+    "Keep >= 15% clean mineral negative space on ad frames for compliant dose/disclaimer footnotes."
+  ],
+  "visual_art_direction": {
+    "style": "Nordic clinical-apothecary calm with warm evening ceramic warmth and clear liquid purity",
+    "lighting": "Soft warm bedside-lamp dusk glow balancing cool mineral plaster shadows",
+    "lens_and_framing": "85mm f/2.8 apothecary jar stillness; 100mm macro for silky powder-into-water dissolve",
+    "set_design": "Matte olive-slate jar, brushed brass measuring spoon, handmade stoneware mug, linen bedside tray",
+    "color_grading": "Muted deep eucalyptus slate, warm oatstone paper, subtle brushed-gold highlights",
+    "typography_notes": "Clean clinical sans-serif paired with crisp tabular mg dosage pills"
+  },
+  "hook_formulas": {
+    "pain_hook": "Still waking up groggy from melatonin gummies?",
+    "outcome_proof": "{proof_point} — a calm melatonin-free evening cup that dissolves completely clear.",
+    "curiosity_offer": "Why nutritionists check for 'elemental glycinate' before buying magnesium."
+  },
+  "static_ad_recipes": [
+    {
+      "deliverable": "hero_poster",
+      "aspect_ratio": "4:5",
+      "layout": "Matte slate supplement jar beside steaming stoneware cup and brushed brass scoop",
+      "focal_zone": "Lower two-thirds warm bedside stone tray + soft rising tea steam",
+      "overlay_zone": "Upper-third calm mineral linen void for melatonin-free headline",
+      "art_direction": "Warm dusk key light catching brushed brass scoop and glass clarity"
+    },
+    {
+      "deliverable": "paid_social_carousel",
+      "aspect_ratio": "1:1",
+      "layout": "4-slide groggy-morning contrast, elemental dose breakdown, clear dissolve, 30-night offer",
+      "slide_flow": [
+        "Slide 1: Melatonin grogginess vs clear morning cup hook",
+        "Slide 2: 300mg Elemental + 200mg L-Theanine label macro",
+        "Slide 3: Clear water dissolve ribbon in glass tumbler",
+        "Slide 4: Starter jar + Free Brass Scoop subscription lockup"
+      ],
+      "art_direction": "Cohesive Nordic eucalyptus & warm stone serenity"
+    },
+    {
+      "deliverable": "product_in_context",
+      "aspect_ratio": "16:9",
+      "layout": "Calm oak nightstand & linen book right-third with soft dusk bedroom bokeh left",
+      "focal_zone": "Right-third Rest+ jar and warm ceramic cup",
+      "overlay_zone": "Left-half tranquil evening wall shadow for wellness headline",
+      "art_direction": "Serene evening wind-down atmosphere"
+    },
+    {
+      "deliverable": "story_reels_cover",
+      "aspect_ratio": "9:16",
+      "layout": "Vertical brass scoop pouring fine powder into clear warm glass in middle 60%",
+      "safe_zone": "Calm slate plaster top 15% and linen surface bottom 22%",
+      "art_direction": "Silky translucent dissolve spiral lit from behind"
+    },
+    {
+      "deliverable": "marketplace_hero_cutout",
+      "aspect_ratio": "1:1",
+      "layout": "Front-facing matte jar with crisp legible supplement label on pure #FFFFFF",
+      "background": "#FFFFFF opaque seamless",
+      "art_direction": "Compliant nutrition e-commerce render with crisp front label"
+    }
+  ],
+  "video_beat_structure": {
+    "pacing_bpm": 100,
+    "music_direction": "Warm ambient acoustic guitar harmonics with soft vinyl brush texture",
+    "beats": [
+      {
+        "id": "s01",
+        "time_range": "00s-08s",
+        "duration_sec": 8,
+        "purpose": "Melatonin grogginess contrast into calm jar reveal",
+        "visual_direction": "Blurry 7am alarm clock snapping cleanly to serene olive-slate Rest+ jar at dusk",
+        "soundscape": "Soft morning chime fading into quiet evening rain room tone",
+        "line_template": "Tired of waking up foggy after melatonin? Meet {product_name}."
+      },
+      {
+        "id": "s02",
+        "time_range": "08s-18s",
+        "duration_sec": 10,
+        "purpose": "Clear dissolve & clean label transparency demo",
+        "visual_direction": "Brass scoop drop into warm water, crystal-clear swirl, crisp front dose close-up",
+        "soundscape": "Gentle water swirl and soft ceramic spoon clink",
+        "line_template": "{key_feature_0} supports calm nightly wind-down with zero sugar."
+      },
+      {
+        "id": "s03",
+        "time_range": "18s-26s",
+        "duration_sec": 8,
+        "purpose": "Screen-free evening mug payoff",
+        "visual_direction": "Person relaxing in cozy armchair sipping warm cup beside soft lamp glow",
+        "soundscape": "Calm exhale and warm acoustic chord swell",
+        "line_template": "Clean elemental calm every night with {brand_name}."
+      },
+      {
+        "id": "s04",
+        "time_range": "26s-30s",
+        "duration_sec": 4,
+        "purpose": "Risk-free trial CTA end-card",
+        "visual_direction": "Deep eucalyptus-slate card with warm gold trial CTA",
+        "soundscape": "Soft warm bell resolve",
+        "line_template": "{offer_cta}"
+      }
+    ]
+  }
+}

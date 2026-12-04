@@ -13,7 +13,7 @@ description: |
   NOT for: direct-response creator UGC scripts and virality scoring (use
   ugc-ads), full SVG logo/brandbook creation (use brandkit), or marketplace-only
   compliance card sets (use marketplace-cards).
-argument-hint: "[--url <https://...> | --brief <brief.json> | --sample-brief] --out <dir>"
+argument-hint: "[--list-templates | --template <slug>] [--url <https://...> | --brief <brief.json> | --sample-brief] --out <dir>"
 ---
 
 # Marketing Studio
@@ -36,13 +36,30 @@ python scripts/campaign_builder.py \
   --reference assets/product.png \
   --out outputs/launch_campaign
 
-# Option C: Zero-network offline / sample brief verification
+# Option C: Build from one of 12 curated vertical templates (standalone or merged with --brief / --url)
+python scripts/campaign_builder.py --list-templates
+python scripts/campaign_builder.py \
+  --template indie-game-reveal \
+  --out outputs/game_reveal
+
+python scripts/campaign_builder.py \
+  --template saas-launch \
+  --brief path/to/my_saas_brief.json \
+  --out outputs/saas_campaign
+
+# Option D: Zero-network offline / sample brief verification
 python scripts/campaign_builder.py \
   --sample-brief \
   --out outputs/sample_campaign
 ```
 
-## 2. Generated Campaign Workspace
+## 2. Curated Vertical Template Packs (`skills/marketing-studio/templates/`)
+
+Run `python scripts/campaign_builder.py --list-templates` to inspect all 12 built-in parameterized templates (`saas-launch`, `skincare-drop`, `indie-game-reveal`, `specialty-coffee`, `hardware-gadget`, `restaurant-promo`, `fitness-app`, `fashion-lookbook`, `b2b-webinar`, `mobile-game-ua`, `dtc-supplement`, `podcast-launch`).
+
+Each template pre-tunes brand voice, palette, compliance guardrails, visual art direction (lighting, lens, set design), hook formulas, 5 static ad layout recipes, and 30s vertical video beat pacing. Passing `--brief <file>` or `--url <https://...>` alongside `--template <slug>` merges your product details cleanly over the template defaults.
+
+## 3. Generated Campaign Workspace
 
 Every run creates 5 coordinated files inside `--out`:
 
@@ -54,7 +71,7 @@ Every run creates 5 coordinated files inside `--out`:
 | `ad_copy_matrix.json` | A/B/C angles (`pain_hook`, `outcome_proof`, `curiosity_offer`) × 4 platforms | Paid media trafficking (Meta, TikTok, YouTube Shorts, X) |
 | `campaign_board.html` | Self-contained dark editorial campaign deck with palette swatches & beat sheet | Stakeholder review in any browser |
 
-## 3. URL Extraction & Safety Rules
+## 4. URL Extraction & Safety Rules
 
 When `--url <https://...>` is supplied (without `--offline`):
 - Validates public `http`/`https` schemes and rejects loopback/private IP targets.
@@ -62,7 +79,7 @@ When `--url <https://...>` is supplied (without `--offline`):
 - Never fabricates clinical claims, unverified percentages, or discount offers not present in the source HTML or brief.
 - Pass `--offline` with `--url` in zero-network CI environments to synthesize a deterministic starter brief from the URL host without making HTTP requests.
 
-## 4. Executing Downstream Image & Video Renders
+## 5. Executing Downstream Image & Video Renders
 
 ### Step 1 — Dry-Run & Render Static Ad Assets
 
@@ -88,7 +105,7 @@ python path/to/open-cinema-skills/scripts/render_pipeline.py \
   outputs/launch_campaign/video_manifest_9x16.json --dry-run
 ```
 
-## 5. UX & Grounding Rules
+## 6. UX & Grounding Rules
 
 1. **Confirm factual constraints first:** Ask before inventing prices, guarantee terms, clinical stats, or shipping offers missing from the URL or brief.
 2. **Preserve reference product geometry:** Whenever the user supplies a product photo, pass `--reference <image>` to `campaign_builder.py` so every image prompt routes to `/v1/images/edits` and shot `s01` switches cleanly to `i2va`.

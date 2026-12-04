@@ -1,0 +1,194 @@
+{
+  "slug": "indie-game-reveal",
+  "title": "Indie Game Steam / Console Reveal",
+  "vertical": "Indie Games & Interactive",
+  "summary": "Key-art hero framing, combat/world-hook beats, wishlist CTA cards, and zero-spoiler narrative teasers for Steam & console reveals.",
+  "tags": ["gaming", "indie", "steam", "console", "trailer"],
+  "brand": {
+    "name": "Cinderveil Studio",
+    "tagline": "A hand-inked clockwork tactics roguelite where every parry rewinds the room.",
+    "category": "Indie Video Game / PC & Console",
+    "domain": "cinderveil.example",
+    "voice": {
+      "tone": "Atmospheric, kinetic, player-first, zero corporate PR fluff",
+      "personality": ["Tactile", "Mysterious", "Sharp"],
+      "do": [
+        "Lead with the core gameplay verb and mechanical twist in the first 5 words",
+        "Pair atmospheric world-building with crisp HUD/combat readability",
+        "Direct every reveal funnel to a single frictionless Wishlist or Play Demo CTA"
+      ],
+      "dont": [
+        "Never promise unconfirmed release dates, console ports, or multiplayer modes",
+        "Never use fake pre-rendered UI badges like '10/10 GOTY' or platform store logos",
+        "Avoid generic 'choose your destiny' fantasy clichés—show the actual mechanic"
+      ]
+    }
+  },
+  "product": {
+    "name": "CHRONO-WICK: Clockwork Bastion",
+    "summary": "Precision turn-based tactical roguelite set inside a collapsing brass cathedral—deflect projectiles, rewind 3-second turns, and chain environmental traps.",
+    "price_tier": "$19.99 Launch / Free Steam Demo",
+    "key_features": [
+      "3-second tactical rewind lets you test lethal parry lines before locking",
+      "48 modular brass relics with chain-reaction physics synergies",
+      "Hand-inked 2.5D gothic diorama stages with dynamic candle lighting",
+      "60 FPS Steam Deck verified demo with instant 15-minute runs"
+    ],
+    "value_props": [
+      "Tactical depth of chess with the kinetic snap of an arcade parry brawler",
+      "Zero filler grinding—every room is a compact 45-second puzzle-duel",
+      "Playable Steam demo live right now with full controller support"
+    ],
+    "proof_points": [
+      "97% positive demo feedback across 640+ playtesters",
+      "Playable 45-minute Steam Next Fest demo live",
+      "Built by a 3-person core indie team"
+    ],
+    "offer_cta": "Wishlist & Play Free Demo on Steam"
+  },
+  "palette": {
+    "primary": "#12101A",
+    "secondary": "#3B2848",
+    "accent": "#F59E0B",
+    "surface": "#EFE6D8",
+    "ink": "#0C0A12",
+    "muted": "#8B7E96"
+  },
+  "target_personas": [
+    {
+      "name": "The Roguelite Tactician",
+      "role": "Hardcore Steam Strategy Player (20-38)",
+      "pain_points": [
+        "Tired of bloated 40-hour RPG tutorials before real combat starts",
+        "RNG deaths without counterplay feel unfair"
+      ],
+      "desired_outcome": "Deep deterministic synergies where smart positioning beats luck",
+      "objection": "Looks stylish, but is the tactical loop actually deep?",
+      "angle": "3-second tactical rewind + 48 chain-reaction brass relics you can test in the free demo"
+    },
+    {
+      "name": "The Steam Deck Commuter",
+      "role": "Handheld Indie Collector (24-42)",
+      "pain_points": [
+        "Modern AAA games drain battery and have unreadable tiny fonts"
+      ],
+      "desired_outcome": "Crisp 60 FPS hand-inked art that plays cleanly in 15-minute bursts",
+      "objection": "Turn-based games often feel sluggish on controller",
+      "angle": "Built controller-first with snappy 45-second rooms and instant resume"
+    },
+    {
+      "name": "The Indie Art & Lore Fan",
+      "role": "Atmospheric Action-Tactics Player (18-32)",
+      "pain_points": [
+        "Generic asset-flip roguelites all look identical"
+      ],
+      "desired_outcome": "Distinctive hand-inked gothic silhouette and unforgettable boss encounters",
+      "objection": "Style-over-substance concern",
+      "angle": "Hand-inked 2.5D dioramas backed by 97% positive playtester scores"
+    }
+  ],
+  "compliance_guardrails": [
+    "Only cite demo availability, platforms, and playtest metrics verified in the brief.",
+    "Never invent ESRB/PEGI ratings or platform certification badges.",
+    "Reserve >= 18% clean upper or lower negative space for game title logo lockups and wishlist banners."
+  ],
+  "visual_art_direction": {
+    "style": "Hand-inked gothic diorama meets warm ember-lit brass clockwork contrast",
+    "lighting": "Chiaroscuro candlelit amber key light cutting through deep indigo cathedral haze",
+    "lens_and_framing": "Dramatic wide 24mm diorama depth for environments; tight 50mm hero silhouette framing",
+    "set_design": "Filigree brass gears, cracked obsidian flagstones, floating ember motes, stark ink linework",
+    "color_grading": "Deep midnight violet shadows, aged parchment midtones, molten amber rim highlights",
+    "typography_notes": "Chiseled condensed serif game title paired with crisp tabular UI telemetry"
+  },
+  "hook_formulas": {
+    "pain_hook": "Tired of roguelites where one bad RNG roll wipes a 40-minute run?",
+    "outcome_proof": "{proof_point} — rewind time three seconds and turn every lethal strike into a trap.",
+    "curiosity_offer": "What happens when chess tactics collide with arcade parries?"
+  },
+  "static_ad_recipes": [
+    {
+      "deliverable": "hero_poster",
+      "aspect_ratio": "4:5",
+      "layout": "Cloaked protagonist silhouette on a towering brass gear facing a colossal clockwork sentinel",
+      "focal_zone": "Dynamic diagonal confrontation across lower-center two-thirds",
+      "overlay_zone": "Clean upper-third midnight cathedral sky for title crest",
+      "art_direction": "Molten amber parry sparks illuminating deep violet ink linework"
+    },
+    {
+      "deliverable": "paid_social_carousel",
+      "aspect_ratio": "1:1",
+      "layout": "4-slide hook, mechanic reveal, relic synergy, and wishlist card",
+      "slide_flow": [
+        "Slide 1: Dramatic parry freeze-frame key art",
+        "Slide 2: 3-second rewind mechanic diorama close-up",
+        "Slide 3: Brass relic chain-reaction explosion frame",
+        "Slide 4: Key art lockup + Steam Demo Wishlist CTA"
+      ],
+      "art_direction": "High-contrast obsidian + amber rim palette across all 4 frames"
+    },
+    {
+      "deliverable": "product_in_context",
+      "aspect_ratio": "16:9",
+      "layout": "Wide Steam capsule key-art diorama anchored right-third with atmospheric mist left",
+      "focal_zone": "Right-third armored hero and towering clockwork spire",
+      "overlay_zone": "Left-half misty cathedral void for game logo + wishlist pill",
+      "art_direction": "Cinematic widescreen chiaroscuro with drifting embers"
+    },
+    {
+      "deliverable": "story_reels_cover",
+      "aspect_ratio": "9:16",
+      "layout": "Vertical tower-ascent boss confrontation centered in middle 60% safe zone",
+      "safe_zone": "Top 15% smoky vault and bottom 22% dark stone clear of Reels/Shorts UI",
+      "art_direction": "Vertical rim-lit brass pendulum framing hero duel"
+    },
+    {
+      "deliverable": "marketplace_hero_cutout",
+      "aspect_ratio": "1:1",
+      "layout": "Collector physical/mascot figurine centerpiece isolated on pure #FFFFFF",
+      "background": "#FFFFFF opaque seamless",
+      "art_direction": "Clean painted collectible brass-and-ink hero statue render with subtle base shadow"
+    }
+  ],
+  "video_beat_structure": {
+    "pacing_bpm": 134,
+    "music_direction": "Clockwork ticking percussion fused with dark cello ostinato and brass stabs",
+    "beats": [
+      {
+        "id": "s01",
+        "time_range": "00s-08s",
+        "duration_sec": 8,
+        "purpose": "Fatal blow cliffhanger + time-rewind hook",
+        "visual_direction": "Lethal blade strike freezes in amber sparks, snapping into hero silhouette reveal",
+        "soundscape": "Sharp metallic clang reversing in time into a deep clockwork chime",
+        "line_template": "One misstep ends the run—unless you rewind time itself in {product_name}."
+      },
+      {
+        "id": "s02",
+        "time_range": "08s-18s",
+        "duration_sec": 10,
+        "purpose": "Core parry & chain-trap loop showcase",
+        "visual_direction": "3 rapid tactical diorama cuts: parry deflection, brass gear trap snap, relic burst",
+        "soundscape": "Crisp mechanical ratchets, resonant sword deflection, stone impact",
+        "line_template": "{key_feature_0} turns lethal traps into instant counter-kills."
+      },
+      {
+        "id": "s03",
+        "time_range": "18s-26s",
+        "duration_sec": 8,
+        "purpose": "Boss scale & demo invitation payoff",
+        "visual_direction": "Sweeping camera orbit around towering cathedral boss illuminated by amber embers",
+        "soundscape": "Full cello swell peaking cleanly before sudden breath silence",
+        "line_template": "Test your tactics today in {brand_name}'s free playable demo."
+      },
+      {
+        "id": "s04",
+        "time_range": "26s-30s",
+        "duration_sec": 4,
+        "purpose": "Wishlist CTA end-card",
+        "visual_direction": "Midnight indigo card with game title and Wishlist CTA",
+        "soundscape": "Single resonant brass bell strike",
+        "line_template": "{offer_cta}"
+      }
+    ]
+  }
+}

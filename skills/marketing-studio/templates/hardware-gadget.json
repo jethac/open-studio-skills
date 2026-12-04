@@ -1,0 +1,194 @@
+{
+  "slug": "hardware-gadget",
+  "title": "Consumer Hardware & Industrial Design",
+  "vertical": "Consumer Electronics & Hardware",
+  "summary": "Anodized aluminum & knurled dial macro art direction, tactile desk-setup context, and engineering spec hooks.",
+  "tags": ["hardware", "electronics", "gadget", "industrial-design"],
+  "brand": {
+    "name": "Kestrel Acoustics",
+    "tagline": "CNC-machined desktop DAC & tactile volume monolith engineered for zero-fatigue listening.",
+    "category": "Consumer Hardware / Audio Electronics",
+    "domain": "kestrelacoustics.example",
+    "voice": {
+      "tone": "Industrial, tactile, spec-honest, restrained",
+      "personality": ["Precision-Machined", "Quiet", "Authoritative"],
+      "do": [
+        "Highlight exact materials, machining tolerances, and acoustic/ergonomic measurements",
+        "Show the object's physical scale next to everyday desk tools (keyboards, headphones)",
+        "Use crisp short-form spec callouts instead of vague luxury adjectives"
+      ],
+      "dont": [
+        "Never fabricate decibel, battery-hour, or latency specs absent from the brief",
+        "Never alter port placement, dial knurling, or chassis seams",
+        "Avoid glowing sci-fi hologram clichés; keep lighting physically believable"
+      ]
+    }
+  },
+  "product": {
+    "name": "Kestrel Dial-01 Desktop DAC/Amp",
+    "summary": "Unibody bead-blasted aluminum desktop DAC and headphone amplifier with a weighted 360-step optical rotary dial and dual balanced outputs.",
+    "price_tier": "$249 Launch Edition",
+    "key_features": [
+      "CNC-milled 6061 aluminum chassis with diamond-knurled brass encoder",
+      "Dual 4.4mm balanced + 6.35mm single-ended front studio jacks",
+      "126 dB dynamic range on single USB-C bus power (zero wall brick)",
+      "Weighted 680g non-slip silicone base stays planted during one-hand turns"
+    ],
+    "value_props": [
+      "Replace tangle-prone desktop amp stacks with one solid aluminum block",
+      "Drive anything from sensitive IEMs to 300-ohm studio headphones cleanly",
+      "Zero drivers needed across macOS, Windows, Linux, and mobile USB-C"
+    ],
+    "proof_points": [
+      "126 dB measured SNR (A-weighted)",
+      "680g solid CNC 6061 aluminum unibody",
+      "2-year direct hardware replacement warranty"
+    ],
+    "offer_cta": "Reserve Batch 02 — Ships With Braided USB-C"
+  },
+  "palette": {
+    "primary": "#16181D",
+    "secondary": "#434A54",
+    "accent": "#E67E22",
+    "surface": "#ECEEF2",
+    "ink": "#0E1014",
+    "muted": "#6D7480"
+  },
+  "target_personas": [
+    {
+      "name": "The Desk Setup Perfectionist",
+      "role": "Industrial Designer / Creative Director (26-44)",
+      "pain_points": [
+        "Plastic audio interfaces look cheap and slide across the desk",
+        "Messy power bricks ruin clean single-cable setups"
+      ],
+      "desired_outcome": "A heavy sculptural dial that elevates both desk feel and sound",
+      "objection": "Can USB-C bus power cleanly drive full-size open-back cans?",
+      "angle": "126 dB dynamic range from one braided USB-C cable inside 680g of milled aluminum"
+    },
+    {
+      "name": "The Late-Night Editor",
+      "role": "Video Editor / Audio Producer (24-40)",
+      "pain_points": [
+        "Background motherboard hiss leaks into sensitive monitoring headphones"
+      ],
+      "desired_outcome": "Dead-silent noise floor and instant tactile mute/gain reach",
+      "objection": "Doesn't want proprietary bloatware drivers",
+      "angle": "Plug-and-play class-compliant USB audio with zero drivers and dead-silent floor"
+    },
+    {
+      "name": "The Mechanical Keyboard Enthusiast",
+      "role": "Software Engineer / Collector (22-36)",
+      "pain_points": [
+        "Volume keys lack tactile precision between calls and music"
+      ],
+      "desired_outcome": "Weighted optical rotary feel matching custom mechanical boards",
+      "objection": "Rotary encoders often develop scratchy pots after a year",
+      "angle": "360-step contactless optical encoder—zero pot scratch, ever"
+    }
+  ],
+  "compliance_guardrails": [
+    "Quote only verified audio/weight/warranty specs from the product brief.",
+    "Preserve exact port layout, LED indicator color, and knurling geometry on reference edits.",
+    "Keep >= 18% clean slate background in posters for technical spec typography."
+  ],
+  "visual_art_direction": {
+    "style": "Braun/Dieter-inspired brutalist industrial photography with razor-sharp specular edge highlights",
+    "lighting": "Long overhead softbox strip light grazing brushed aluminum chamfers + warm amber accent rim",
+    "lens_and_framing": "90mm tilt-shift macro for zero keystoning and crisp chamfer geometry",
+    "set_design": "Matte dark basalt desk mat, walnut wrist rest edge, braided cable curve, zero desk clutter",
+    "color_grading": "Neutral graphite steel, crisp silver speculars, punchy burnt-orange dial indicator",
+    "typography_notes": "Technical Swiss grotesk headlines + tabular monospace spec callouts"
+  },
+  "hook_formulas": {
+    "pain_hook": "Stop plugging $400 headphones into noisy motherboard audio jacks.",
+    "outcome_proof": "{proof_point} — all powered by a single braided USB-C cable.",
+    "curiosity_offer": "Why hardware minimalists are replacing 3-box amp stacks with {product_name}."
+  },
+  "static_ad_recipes": [
+    {
+      "deliverable": "hero_poster",
+      "aspect_ratio": "4:5",
+      "layout": "Three-quarter hero angle showing chamfered aluminum housing and orange-accented dial",
+      "focal_zone": "Lower-center sculptural chassis resting on matte slate stone",
+      "overlay_zone": "Clean upper-third light gray studio sweep for Swiss spec headline",
+      "art_direction": "Knife-edge specular strip catching diamond-knurled dial teeth"
+    },
+    {
+      "deliverable": "paid_social_carousel",
+      "aspect_ratio": "1:1",
+      "layout": "4-slide silhouette hook, knurled dial macro, desk-in-context, batch reservation CTA",
+      "slide_flow": [
+        "Slide 1: Moody dark-slate hero profile",
+        "Slide 2: Macro knurled brass/aluminum encoder close-up",
+        "Slide 3: Clean single-cable desk setup beside mechanical keyboard",
+        "Slide 4: Top-down hardware blueprint symmetry + CTA lockup"
+      ],
+      "art_direction": "Consistent cool graphite studio lighting with burnt-orange LED glow"
+    },
+    {
+      "deliverable": "product_in_context",
+      "aspect_ratio": "16:9",
+      "layout": "Architect desk workstation right-third beside studio headphones",
+      "focal_zone": "Right-third DAC unit with braided cable sweeping cleanly off-frame",
+      "overlay_zone": "Left-half soft walnut/slate bokeh for launch headline",
+      "art_direction": "Warm architectural task lamp balancing cool aluminum chassis"
+    },
+    {
+      "deliverable": "story_reels_cover",
+      "aspect_ratio": "9:16",
+      "layout": "Vertical 45-degree top-down hero shot centered in middle 60% safe zone",
+      "safe_zone": "Matte dark slate top 15% and bottom 22%",
+      "art_direction": "Radial light ring illuminating rotary dial chamfer"
+    },
+    {
+      "deliverable": "marketplace_hero_cutout",
+      "aspect_ratio": "1:1",
+      "layout": "Three-quarter front studio shot isolated on pure #FFFFFF",
+      "background": "#FFFFFF opaque seamless",
+      "art_direction": "Razor-sharp industrial render showing front jacks and dial clearly"
+    }
+  ],
+  "video_beat_structure": {
+    "pacing_bpm": 120,
+    "music_direction": "Clean analog synth arpeggio with tactile click percussion",
+    "beats": [
+      {
+        "id": "s01",
+        "time_range": "00s-08s",
+        "duration_sec": 8,
+        "purpose": "Cable clutter contrast into solid aluminum reveal",
+        "visual_direction": "Tangled desktop audio cords snapping cleanly to one milled aluminum block",
+        "soundscape": "Heavy machined aluminum thud on desk mat + crisp optical detent click",
+        "line_template": "Still fighting tangled audio bricks on your desk? Meet {product_name}."
+      },
+      {
+        "id": "s02",
+        "time_range": "08s-18s",
+        "duration_sec": 10,
+        "purpose": "Tactile dial & dual-output engineering demo",
+        "visual_direction": "Macro thumb turn on knurled dial, 4.4mm plug snap, single USB-C connection",
+        "soundscape": "Precision metallic jack click and smooth weighted rotation",
+        "line_template": "{key_feature_0} delivers silent studio clarity over one cable."
+      },
+      {
+        "id": "s03",
+        "time_range": "18s-26s",
+        "duration_sec": 8,
+        "purpose": "Late-night listening desk payoff",
+        "visual_direction": "Slow orbit around headphones resting beside illuminated dial on walnut desk",
+        "soundscape": "Warm deep sub bass bloom resolving cleanly",
+        "line_template": "Zero bloatware, pure tactile precision by {brand_name}."
+      },
+      {
+        "id": "s04",
+        "time_range": "26s-30s",
+        "duration_sec": 4,
+        "purpose": "Batch reservation CTA end-card",
+        "visual_direction": "Graphite end-card with burnt-orange reservation CTA",
+        "soundscape": "Clean crisp audio relay click",
+        "line_template": "{offer_cta}"
+      }
+    ]
+  }
+}

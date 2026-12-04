@@ -1,0 +1,102 @@
+{
+  "version": "1.0.0",
+  "description": "Curated vertical campaign templates for Open Marketing Studio (scripts/campaign_builder.py --template <slug>).",
+  "templates": [
+    {
+      "slug": "saas-launch",
+      "title": "B2B / DevTool SaaS Launch",
+      "vertical": "B2B SaaS & Developer Tools",
+      "file": "saas-launch.json",
+      "summary": "High-trust architectural UI showcase, latency/ROI proof hooks, and crisp dark-mode commercial pacing for developer tools and B2B SaaS launches.",
+      "tags": ["b2b", "saas", "devtool", "launch", "software"]
+    },
+    {
+      "slug": "skincare-drop",
+      "title": "DTC Skincare & Beauty Drop",
+      "vertical": "DTC Beauty & Skincare",
+      "file": "skincare-drop.json",
+      "summary": "Tactile serum/glass macro lighting, ingredient transparency guardrails, and routine-reveal hooks for clean-beauty product drops.",
+      "tags": ["dtc", "beauty", "skincare", "cosmetics", "drop"]
+    },
+    {
+      "slug": "indie-game-reveal",
+      "title": "Indie Game Steam / Console Reveal",
+      "vertical": "Indie Games & Interactive",
+      "file": "indie-game-reveal.json",
+      "summary": "Key-art hero framing, combat/world-hook beats, wishlist CTA cards, and zero-spoiler narrative teasers for Steam & console reveals.",
+      "tags": ["gaming", "indie", "steam", "console", "trailer"]
+    },
+    {
+      "slug": "specialty-coffee",
+      "title": "Specialty Coffee & Craft Beverage DTC",
+      "vertical": "Food & Beverage DTC",
+      "file": "specialty-coffee.json",
+      "summary": "Sensory crema/pour macro photography, cost-per-cup savings hooks, and tactile packaging aesthetics for roasters and craft drinks.",
+      "tags": ["coffee", "beverage", "food", "dtc", "roaster"]
+    },
+    {
+      "slug": "hardware-gadget",
+      "title": "Consumer Hardware & Industrial Design",
+      "vertical": "Consumer Electronics & Hardware",
+      "file": "hardware-gadget.json",
+      "summary": "Anodized aluminum & knurled dial macro art direction, tactile desk-setup context, and engineering spec hooks.",
+      "tags": ["hardware", "electronics", "gadget", "industrial-design"]
+    },
+    {
+      "slug": "restaurant-promo",
+      "title": "Local Hospitality & Culinary Launch",
+      "vertical": "Hospitality & Local Culinary",
+      "file": "restaurant-promo.json",
+      "summary": "Warm candlelit tabletop plating, chef-pass motion hooks, and reservation/tasting-menu conversion CTAs.",
+      "tags": ["restaurant", "food", "local", "hospitality", "dining"]
+    },
+    {
+      "slug": "fitness-app",
+      "title": "Consumer Fitness & Habit Subscription App",
+      "vertical": "Consumer Mobile App & Wellness",
+      "file": "fitness-app.json",
+      "summary": "Real-world workout context, streak/coaching progress UI framing, and zero-guilt habit-formation subscription hooks.",
+      "tags": ["fitness", "mobile-app", "subscription", "workout", "health"]
+    },
+    {
+      "slug": "fashion-lookbook",
+      "title": "Seasonal Apparel Capsule Lookbook",
+      "vertical": "Apparel & Fashion DTC",
+      "file": "fashion-lookbook.json",
+      "summary": "Editorial drape & textile macro photography, limited-run capsule scarcity hooks, and runway-to-street vertical pacing.",
+      "tags": ["fashion", "apparel", "lookbook", "capsule", "streetwear"]
+    },
+    {
+      "slug": "b2b-webinar",
+      "title": "B2B Lead-Gen Webinar & Live Demo",
+      "vertical": "B2B Demand Gen & Events",
+      "file": "b2b-webinar.json",
+      "summary": "Speaker-authority framing, agenda-takeaway proof cards, and zero-fluff registration CTA locks for B2B live workshops.",
+      "tags": ["b2b", "webinar", "event", "lead-gen", "demo"]
+    },
+    {
+      "slug": "mobile-game-ua",
+      "title": "Mobile Game Performance UA Pack",
+      "vertical": "Mobile Gaming User Acquisition",
+      "file": "mobile-game-ua.json",
+      "summary": "3-second fail/clutch playable hooks, thumb-zone HUD clarity, and high-velocity install conversion end-cards.",
+      "tags": ["mobile-game", "ua", "performance", "playable", "gaming"]
+    },
+    {
+      "slug": "dtc-supplement",
+      "title": "Functional Nutrition & Daily Supplement",
+      "vertical": "Wellness & Functional Nutrition",
+      "file": "dtc-supplement.json",
+      "summary": "Clinical-minimalist apothecary aesthetic, bioavailable dose transparency, and structure/function-compliant copy guardrails.",
+      "tags": ["supplement", "nutrition", "wellness", "dtc", "health"]
+    },
+    {
+      "slug": "podcast-launch",
+      "title": "Creator Media & Podcast Trailer Pack",
+      "vertical": "Creator Media & Audio Shows",
+      "file": "podcast-launch.json",
+      "summary": "Studio condenser mic intimacy, provocative episode clip hooks, and multi-platform follow/subscribe cover art.",
+      "tags": ["podcast", "media", "creator", "audio", "trailer"]
+    }
+  ]
+}

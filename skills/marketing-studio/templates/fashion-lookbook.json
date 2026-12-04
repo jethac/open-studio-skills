@@ -1,0 +1,193 @@
+{
+  "slug": "fashion-lookbook",
+  "title": "Seasonal Apparel Capsule Lookbook",
+  "vertical": "Apparel & Fashion DTC",
+  "summary": "Editorial drape & textile macro photography, limited-run capsule scarcity hooks, and runway-to-street vertical pacing.",
+  "tags": ["fashion", "apparel", "lookbook", "capsule", "streetwear"],
+  "brand": {
+    "name": "Atelier Vane",
+    "tagline": "Architectural heavyweight organic twill & storm-weave outerwear in numbered seasonal runs.",
+    "category": "Apparel & Fashion / Capsule Drop",
+    "domain": "ateliervane.example",
+    "voice": {
+      "tone": "Editorial, tactile, understated, silhouette-first",
+      "personality": ["Sculptural", "Restrained", "Craft-Obsessed"],
+      "do": [
+        "Lead with fabric weight (gsm), weave texture, garment silhouette, and exact capsule run details",
+        "Frame garments in architectural daylight where drape, stitching, and hardware read cleanly",
+        "Keep copy sparse and poetic—let fabric texture carry 70% of the message"
+      ],
+      "dont": [
+        "Never invent sustainability certifications (GOTS, B-Corp) unless supplied in the brief",
+        "Never alter garment seam lines, button count, collar geometry, or colorway",
+        "Avoid loud discount stickers or busy coupon borders over lookbook photography"
+      ]
+    }
+  },
+  "product": {
+    "name": "Capsule 07 — 420gsm Box Chore Coat",
+    "summary": "Relaxed architectural chore jacket cut from Japanese 420gsm brushed cotton twill with concealed horn buttons and double-needle felled seams.",
+    "price_tier": "$265 / Numbered Run of 300",
+    "key_features": [
+      "420gsm Japanese brushed organic cotton twill with structured drape",
+      "Concealed matte corozo nut placket + reinforced elbow darts",
+      "Two deep bellows utility pockets + hidden internal passport pocket",
+      "Pre-washed enzyme finish eliminates shrinkage from wear one"
+    ],
+    "value_props": [
+      "Structured enough for studio client meetings, relaxed enough over heavy hoodies",
+      "Built for three-season layering without synthetic shell crinkle",
+      "Individually numbered woven interior batch tag (001–300)"
+    ],
+    "proof_points": [
+      "420gsm custom-milled cotton twill",
+      "Numbered batch of 300 pieces",
+      "Free 30-day size exchange & tailored fit guide"
+    ],
+    "offer_cta": "Shop Capsule 07 Before Archive Close"
+  },
+  "palette": {
+    "primary": "#1A1918",
+    "secondary": "#5E584F",
+    "accent": "#B85D3B",
+    "surface": "#EFECE6",
+    "ink": "#11100F",
+    "muted": "#7A746B"
+  },
+  "target_personas": [
+    {
+      "name": "The Creative Architect",
+      "role": "Designer / Studio Principal (27-45)",
+      "pain_points": [
+        "Fast-fashion chore coats feel thin, boxy, and lose shape after two washes"
+      ],
+      "desired_outcome": "One sculptural heavyweight outer layer that drapes cleanly year after year",
+      "objection": "Unsure how 420gsm twill feels indoors vs outdoors",
+      "angle": "Enzyme-washed 420gsm brushed cotton breaks in softly from day one"
+    },
+    {
+      "name": "The Capsule Collector",
+      "role": "Menswear / Unisex Streetwear Buyer (22-38)",
+      "pain_points": [
+        "Oversaturated logo hype drops lack real fabric substance"
+      ],
+      "desired_outcome": "Stealth architectural tailoring with tactile hardware and numbered provenance",
+      "objection": "Concerned about sizing accuracy on limited drops",
+      "angle": "Numbered batch of 300 with free 30-day instant size swaps"
+    },
+    {
+      "name": "The Carry-On Minimalist",
+      "role": "Frequent creative traveler (25-42)",
+      "pain_points": [
+        "Packing separate blazer and weekend jacket eats suitcase space"
+      ],
+      "desired_outcome": "One utility-pocketed outer layer that bridges flights, dinners, and walks",
+      "objection": "Heavy twill can wrinkle heavily in luggage",
+      "angle": "Dense 420gsm weave resists creasing and packs hidden passport pockets"
+    }
+  ],
+  "compliance_guardrails": [
+    "Only cite fabric weights, mill origins, batch counts, and return terms verified in the brief.",
+    "Preserve exact garment silhouette, pocket stitching, and true colorway hue across renders.",
+    "Maintain >= 20% clean concrete/plaster negative space for minimal editorial typography."
+  ],
+  "visual_art_direction": {
+    "style": "Brutalist concrete gallery lookbook under crisp overcast skylight with tactile textile macro depth",
+    "lighting": "Soft diffused overhead north-light catching brushed twill nap and subtle seam shadows",
+    "lens_and_framing": "85mm f/2.2 full-to-three-quarter editorial drape; 100mm macro for stitch & button grain",
+    "set_design": "Poured architectural concrete column, raw plaster plinth, natural linen drape, zero clutter",
+    "color_grading": "Film-matte charcoal blacks, warm unbleached bone highlights, muted terracotta accent",
+    "typography_notes": "Sparse editorial display sans with wide tracking and subtle batch-number stamps"
+  },
+  "hook_formulas": {
+    "pain_hook": "Tired of thin chore jackets that collapse like cardboard after one wash?",
+    "outcome_proof": "{proof_point} — architectural drape cut to outlast seasonal trends.",
+    "curiosity_offer": "Why stylists are trading padded blazers for {product_name}."
+  },
+  "static_ad_recipes": [
+    {
+      "deliverable": "hero_poster",
+      "aspect_ratio": "4:5",
+      "layout": "Full-to-three-quarter studio lookbook stance beside raw concrete pillar",
+      "focal_zone": "Center-right model silhouette showcasing shoulder drape and pocket lines",
+      "overlay_zone": "Clean upper-left warm plaster void for Capsule 07 wordmark",
+      "art_direction": "Crisp north-light modeling highlighting 420gsm twill grain"
+    },
+    {
+      "deliverable": "paid_social_carousel",
+      "aspect_ratio": "1:1",
+      "layout": "4-slide silhouette hook, textile macro, utility pocket detail, capsule archive CTA",
+      "slide_flow": [
+        "Slide 1: Editorial concrete lookbook full-drape stance",
+        "Slide 2: Macro 420gsm twill weave & concealed corozo button",
+        "Slide 3: Hands sliding notebook into deep bellows pocket",
+        "Slide 4: Garment flat-lay + numbered batch 001–300 CTA"
+      ],
+      "art_direction": "Cohesive film-matte warm stone & espresso palette"
+    },
+    {
+      "deliverable": "product_in_context",
+      "aspect_ratio": "16:9",
+      "layout": "Gallery courtyard stride anchored right-third with calm architectural wall left",
+      "focal_zone": "Right-third natural motion capturing fabric movement",
+      "overlay_zone": "Left-half clean textured concrete expanse for lookbook headline",
+      "art_direction": "Crisp overcast architectural daylight"
+    },
+    {
+      "deliverable": "story_reels_cover",
+      "aspect_ratio": "9:16",
+      "layout": "Centered editorial mirror-frame silhouette inside middle 60% safe zone",
+      "safe_zone": "Top 15% skylight plaster and bottom 22% poured concrete floor",
+      "art_direction": "Sculptural collar & lapel close-up transitioning to full drape"
+    },
+    {
+      "deliverable": "marketplace_hero_cutout",
+      "aspect_ratio": "1:1",
+      "layout": "Crisp ghost-mannequin or flat-lay garment front view on pure #FFFFFF",
+      "background": "#FFFFFF opaque seamless",
+      "art_direction": "True-color textile rendering showing exact seam and pocket proportions"
+    }
+  ],
+  "video_beat_structure": {
+    "pacing_bpm": 106,
+    "music_direction": "Minimalist analog bassline with crisp brushed percussive texture",
+    "beats": [
+      {
+        "id": "s01",
+        "time_range": "00s-08s",
+        "duration_sec": 8,
+        "purpose": "Flimsy jacket contrast into heavyweight capsule reveal",
+        "visual_direction": "Close-up heavy twill sleeve sweeping past raw concrete into full lookbook pose",
+        "soundscape": "Crisp heavy cotton fabric brush and calm gallery footstep",
+        "line_template": "Most chore coats feel paper-thin. Meet {product_name}."
+      },
+      {
+        "id": "s02",
+        "time_range": "08s-18s",
+        "duration_sec": 10,
+        "purpose": "Textile macro, concealed placket & pocket utility demo",
+        "visual_direction": "Macro stitch glide, button closure snap, bellows pocket hand tuck",
+        "soundscape": "Tactile fabric rustle and soft matte button click",
+        "line_template": "{key_feature_0} holds architectural drape all year round."
+      },
+      {
+        "id": "s03",
+        "time_range": "18s-26s",
+        "duration_sec": 8,
+        "purpose": "Street-to-studio styling payoff",
+        "visual_direction": "Slow orbit around model stepping into sunlit courtyard wearing capsule coat",
+        "soundscape": "Soft city breeze and warm minimalist chord swell",
+        "line_template": "Numbered seasonal tailoring by {brand_name}."
+      },
+      {
+        "id": "s04",
+        "time_range": "26s-30s",
+        "duration_sec": 4,
+        "purpose": "Capsule shop CTA end-card",
+        "visual_direction": "Charcoal-and-bone editorial card with archive CTA",
+        "soundscape": "Clean minimal percussive tap resolve",
+        "line_template": "{offer_cta}"
+      }
+    ]
+  }
+}

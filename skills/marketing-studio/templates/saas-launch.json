@@ -1,0 +1,194 @@
+{
+  "slug": "saas-launch",
+  "title": "B2B / DevTool SaaS Launch",
+  "vertical": "B2B SaaS & Developer Tools",
+  "summary": "High-trust architectural UI showcase, latency/ROI proof hooks, and crisp dark-mode commercial pacing for developer tools and B2B SaaS launches.",
+  "tags": ["b2b", "saas", "devtool", "launch", "software"],
+  "brand": {
+    "name": "Tracegrid",
+    "tagline": "Deterministic CI/CD observability that catches flaky deploys in 90 seconds.",
+    "category": "Developer Tools / B2B SaaS",
+    "domain": "tracegrid.example",
+    "voice": {
+      "tone": "Architectural, candid, spec-driven, zero buzzwords",
+      "personality": ["Precise", "Pragmatic", "Engineer-First"],
+      "do": [
+        "Lead with concrete latency, build-time, or MTTR benchmarks from the brief",
+        "Name the exact workflow bottleneck (CI queues, flaky integration tests, blind rollbacks)",
+        "Keep headlines scannable in <= 7 words with technical specificity"
+      ],
+      "dont": [
+        "Never use hollow AI hype ('next-gen magic', '10x overnight', 'autonomous everything')",
+        "Never invent SOC2, HIPAA, or SLA uptime numbers not supplied in the brief",
+        "Avoid busy neon stock-brain imagery; favor clean dark-slate UI geometry"
+      ]
+    }
+  },
+  "product": {
+    "name": "Tracegrid Cloud Profiler",
+    "summary": "Drop-in build and trace profiler that pinpoints CI slowdowns, regression commits, and flaky test roots in under two minutes with one CLI flag.",
+    "price_tier": "Free tier / $29 per seat monthly",
+    "key_features": [
+      "Zero-config OpenTelemetry & GitHub Actions collector in 1 CLI command",
+      "Commit-level flamegraph diffing across pull requests",
+      "Automated flaky-test quarantine with root-cause stack traces",
+      "Sub-200ms query latency across 90 days of build telemetry"
+    ],
+    "value_props": [
+      "Cut median CI wait times by 42% without rewriting pipeline YAML",
+      "Stop shipping blind hotfixes by isolating regression commits before merge",
+      "Give every engineer instant trace diffs inside their PR comments"
+    ],
+    "proof_points": [
+      "Setup in under 90 seconds with 1 CLI command",
+      "42% median CI queue reduction across 300+ engineering teams",
+      "Zero agent overhead (<1.2% CPU footprint)"
+    ],
+    "offer_cta": "Run Free PR Trace Audit"
+  },
+  "palette": {
+    "primary": "#0F141E",
+    "secondary": "#263B59",
+    "accent": "#38BDF8",
+    "surface": "#F1F5F9",
+    "ink": "#0B0F17",
+    "muted": "#64748B"
+  },
+  "target_personas": [
+    {
+      "name": "The Staff Platform Engineer",
+      "role": "Platform / DevEx Lead (Series A–C)",
+      "pain_points": [
+        "Developers burn 45 minutes a day waiting on opaque CI pipelines",
+        "APM dashboards cost a fortune and still miss build-step bottlenecks"
+      ],
+      "desired_outcome": "Instant flamegraph clarity on every slow PR without maintenance burden",
+      "objection": "Another observability agent will slow down runners or require weeks of instrumentation",
+      "angle": "One CLI flag, <1.2% overhead, first PR flamegraph in 90 seconds"
+    },
+    {
+      "name": "The VP of Engineering",
+      "role": "Engineering Executive (30–200 devs)",
+      "pain_points": [
+        "Release cadence stalls every Friday due to flaky end-to-end suites"
+      ],
+      "desired_outcome": "Predictable merge-to-prod throughput and visible team velocity gains",
+      "objection": "Hard to justify another SaaS seat cost during budget scrutiny",
+      "angle": "42% faster CI queues pays back the $29 seat in saved compute on day one"
+    },
+    {
+      "name": "The Solo Full-Stack Builder",
+      "role": "Startup Founder / Indie Hacker",
+      "pain_points": [
+        "Production regressions slip through because local logs don't match CI"
+      ],
+      "desired_outcome": "Reproducible trace diffs right inside GitHub pull requests",
+      "objection": "Enterprise tools feel bloated for a 3-person team",
+      "angle": "Starts free in 90 seconds—no sales call, no YAML overhaul"
+    }
+  ],
+  "compliance_guardrails": [
+    "Quote only verified latency, overhead, or savings benchmarks supplied in the product brief.",
+    "Do not imply security certifications (SOC2, ISO27001, FedRAMP) unless explicitly confirmed.",
+    "Preserve legible high-contrast dark-mode hierarchy with >= 18% clean upper/left space for UI callouts."
+  ],
+  "visual_art_direction": {
+    "style": "Architectural dark-slate hardware/software precision with crisp glassmorphic depth planes",
+    "lighting": "Cool rim key light from upper-left with subtle cyan edge bounce and soft matte ambient fill",
+    "lens_and_framing": "50mm/85mm rectilinear studio framing, zero fisheye distortion, clean geometric grid alignment",
+    "set_design": "Brushed slate monolith plinths, smoked acrylic glass slabs, matte anodized aluminum edges",
+    "color_grading": "Cool obsidian shadows, neutral slate midtones, surgical electric-cyan highlights",
+    "typography_notes": "Geometric sans headlines paired with crisp monospace spec badges"
+  },
+  "hook_formulas": {
+    "pain_hook": "Your CI pipeline isn't slow—{key_feature_short} is hiding where 42% of your build time dies.",
+    "outcome_proof": "{proof_point} — see the exact commit slowing down your merge queue in 90 seconds.",
+    "curiosity_offer": "Why platform teams are replacing bloated APM dashboards with one CLI flag."
+  },
+  "static_ad_recipes": [
+    {
+      "deliverable": "hero_poster",
+      "aspect_ratio": "4:5",
+      "layout": "Floating angled dark-mode UI card hovering above a matte slate plinth",
+      "focal_zone": "Lower two-thirds architectural device/UI slab",
+      "overlay_zone": "Upper-third deep navy negative space for 5-word ROI headline",
+      "art_direction": "Surgical cyan rim lighting tracing brushed aluminum bezel and layered translucent trace cards"
+    },
+    {
+      "deliverable": "paid_social_carousel",
+      "aspect_ratio": "1:1",
+      "layout": "4-slide problem-to-flamegraph walkthrough",
+      "slide_flow": [
+        "Slide 1: Red-vs-cyan bottleneck contrast hook",
+        "Slide 2: Macro CLI terminal / single-flag setup card",
+        "Slide 3: PR diff trace side-by-side proof",
+        "Slide 4: Clean pricing tier + free audit CTA"
+      ],
+      "art_direction": "Consistent obsidian slate backdrop with subtle 1px hairline grid lines"
+    },
+    {
+      "deliverable": "product_in_context",
+      "aspect_ratio": "16:9",
+      "layout": "Wide developer desk workstation anchored right-third with calm blur left",
+      "focal_zone": "Right-third ultrawide display showing crisp build trace geometry",
+      "overlay_zone": "Left-half soft dark gradient for SaaS value prop + CTA pill",
+      "art_direction": "Moody architectural studio desk lamp + cool screen glow"
+    },
+    {
+      "deliverable": "story_reels_cover",
+      "aspect_ratio": "9:16",
+      "layout": "Vertical terminal-to-flamegraph stack centered in middle 60% safe zone",
+      "safe_zone": "Top 15% and bottom 22% kept clear slate for social UI overlays",
+      "art_direction": "Crisp high-contrast vertical light beam illuminating floating metric glass card"
+    },
+    {
+      "deliverable": "marketplace_hero_cutout",
+      "aspect_ratio": "1:1",
+      "layout": "Clean isometric dark-glass dashboard monolith on pure #FFFFFF",
+      "background": "#FFFFFF opaque seamless",
+      "art_direction": "Ultra-sharp studio product render with subtle base shadow and zero badges"
+    }
+  ],
+  "video_beat_structure": {
+    "pacing_bpm": 122,
+    "music_direction": "Clean minimalist synth pulse with crisp modular percussive clicks",
+    "beats": [
+      {
+        "id": "s01",
+        "time_range": "00s-08s",
+        "duration_sec": 8,
+        "purpose": "Scroll-stopping developer frustration hook + sharp reveal",
+        "visual_direction": "Close-up stalled terminal build timer snapping cleanly to an illuminated floating UI slab",
+        "soundscape": "Soft keyboard rattle snapping into a clean low-end sub drop on reveal",
+        "line_template": "Still waiting 20 minutes on flaky CI runs? Meet {product_name}."
+      },
+      {
+        "id": "s02",
+        "time_range": "08s-18s",
+        "duration_sec": 10,
+        "purpose": "Single-command setup & bottleneck isolation demo",
+        "visual_direction": "3 fast rhythmic cuts: CLI flag entry, flamegraph spike zoom, regression commit highlight",
+        "soundscape": "Tactile mechanical keystrokes synced with crisp UI confirmation chimes",
+        "line_template": "{key_feature_0} pinpoints the exact commit slowing your team down."
+      },
+      {
+        "id": "s03",
+        "time_range": "18s-26s",
+        "duration_sec": 8,
+        "purpose": "Team velocity payoff & benchmark proof",
+        "visual_direction": "Engineer closing PR smoothly on clean desk setup as green deploy check settles in frame",
+        "soundscape": "Calm studio room tone with subtle rising warm synth pad",
+        "line_template": "{proof_point_0} with {brand_name}."
+      },
+      {
+        "id": "s04",
+        "time_range": "26s-30s",
+        "duration_sec": 4,
+        "purpose": "Direct free-audit CTA end-card",
+        "visual_direction": "Deterministic slate title card with brand wordmark and CTA subtitle",
+        "soundscape": "Clean resonant final chord resolve",
+        "line_template": "{offer_cta}"
+      }
+    ]
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "slug": "fitness-app",
+  "title": "Consumer Fitness & Habit Subscription App",
+  "vertical": "Consumer Mobile App & Wellness",
+  "summary": "Real-world workout context, streak/coaching progress UI framing, and zero-guilt habit-formation subscription hooks.",
+  "tags": ["fitness", "mobile-app", "subscription", "workout", "health"],
+  "brand": {
+    "name": "Pacecraft",
+    "tagline": "20-minute adaptive strength & mobility sessions built around your actual week.",
+    "category": "Consumer Fitness App / Subscription",
+    "domain": "pacecraft.example",
+    "voice": {
+      "tone": "Grounded, encouraging, athletic, zero shame or toxic hustle",
+      "personality": ["Kinetic", "Supportive", "Consistent"],
+      "do": [
+        "Focus on realistic time windows (20 minutes, living-room mat, travel hotel) and sustainable streaks",
+        "Pair authentic human movement with crisp legible mobile timer/progress UI",
+        "Highlight adaptive coaching and low-friction trial offers"
+      ],
+      "dont": [
+        "Never promise extreme weight-loss numbers ('lose 15 lbs in 14 days') or medical rehab claims",
+        "Avoid hyper-shredded unattainable studio lighting—use relatable daylight athleticism",
+        "Never clutter mobile screen mockups with microscopic illegible charts"
+      ]
+    }
+  },
+  "product": {
+    "name": "Pacecraft Adaptive Training Pass",
+    "summary": "Smart 20-minute strength, kettlebell, and mobility coaching app that auto-adjusts load and tempo based on your sleep, equipment, and schedule.",
+    "price_tier": "14-Day Free Trial / $12.99 monthly",
+    "key_features": [
+      "20-minute progressive sessions tailored to bodyweight, bands, or dumbbells",
+      "Auto-rebalancing weekly plan when work or travel disrupts a workout",
+      "Real-time form cues with audio tempo coaching (watch & phone sync)",
+      "Zero-guilt Streak Freeze keeps momentum alive on recovery days"
+    ],
+    "value_props": [
+      "Never skip a whole week just because Tuesday ran late at the office",
+      "Build measurable strength in 20 focused minutes without commuting to a gym",
+      "Replace random social-media workouts with progressive tracking"
+    ],
+    "proof_points": [
+      "4.9/5 App Rating across 9,200+ reviews",
+      "83% 90-day member consistency rate",
+      "20-minute average session length"
+    ],
+    "offer_cta": "Start Your 14-Day Free Training Plan"
+  },
+  "palette": {
+    "primary": "#101820",
+    "secondary": "#1F4E5B",
+    "accent": "#34D399",
+    "surface": "#F3F7F5",
+    "ink": "#0B1218",
+    "muted": "#64748B"
+  },
+  "target_personas": [
+    {
+      "name": "The Busy Desk Athlete",
+      "role": "Product Manager / Parent (28-44)",
+      "pain_points": [
+        "60-minute gym programs collapse the moment a meeting runs over",
+        "All-or-nothing streak apps make one missed day feel like failure"
+      ],
+      "desired_outcome": "Consistent 20-minute home strength sessions that flex with real life",
+      "objection": "20 minutes doesn't feel long enough to see real strength gains",
+      "angle": "Progressive overload + zero junk volume—83% 90-day member consistency"
+    },
+    {
+      "name": "The Frequent Traveler",
+      "role": "Consultant / Account Lead (26-42)",
+      "pain_points": [
+        "Hotel gyms vary wildly in equipment from week to week"
+      ],
+      "desired_outcome": "Instant equipment filter swapping barbell blocks for hotel-room dumbbells",
+      "objection": "Tired of downloading videos over slow hotel Wi-Fi",
+      "angle": "One-tap offline session packs adapted to whatever equipment is in front of you"
+    },
+    {
+      "name": "The Mobility-Minded Runner",
+      "role": "Recreational runner / cyclist (24-48)",
+      "pain_points": [
+        "Tight hips and lower back stiffness from desk hours + weekend miles"
+      ],
+      "desired_outcome": "Guided strength + joint mobility balanced automatically around run days",
+      "objection": "Doesn't want heavy bodybuilding splits that leave legs wrecked",
+      "angle": "Audio tempo cues + recovery-aware load adjustments built for longevity"
+    }
+  ],
+  "compliance_guardrails": [
+    "No unverified fat-loss, body-transformation, or medical rehabilitation claims.",
+    "Trial length and monthly subscription pricing must match the supplied brief accurately.",
+    "Preserve clean mobile safe zones (top 15%, bottom 22%) when framing smartphone workout UI."
+  ],
+  "visual_art_direction": {
+    "style": "Crisp morning daylight athleticism paired with clean high-contrast fitness telemetry UI",
+    "lighting": "Fresh directional morning window light across hardwood floor with subtle emerald rim accent",
+    "lens_and_framing": "35mm lifestyle dynamic angle for full-body kettlebell/mat motion; 50mm for watch/phone hand-off",
+    "set_design": "Warm oak living-room floor, matte charcoal yoga mat, cast-iron kettlebell, sunlit plant silhouette",
+    "color_grading": "Clean crisp whites, deep slate charcoal shadows, vibrant mint-emerald UI highlights",
+    "typography_notes": "Bold condensed athletic display numbers paired with crisp geometric sans"
+  },
+  "hook_formulas": {
+    "pain_hook": "Quit 60-minute programs built for people with zero meetings.",
+    "outcome_proof": "{proof_point} — adaptive 20-minute sessions that rebalance around your week.",
+    "curiosity_offer": "Why busy professionals are hitting 90-day streaks without stepping inside a gym."
+  },
+  "static_ad_recipes": [
+    {
+      "deliverable": "hero_poster",
+      "aspect_ratio": "4:5",
+      "layout": "Smartphone displaying clean 20-min workout ring floating beside matte kettlebell on oak floor",
+      "focal_zone": "Lower two-thirds sunlit mat & athletic gear + legible device frame",
+      "overlay_zone": "Upper-third clean sunlit wall negative space for habit hook",
+      "art_direction": "Fresh morning key light catching mint-emerald progress ring glow"
+    },
+    {
+      "deliverable": "paid_social_carousel",
+      "aspect_ratio": "1:1",
+      "layout": "4-slide missed-gym hook, 1-tap equipment swap, living room action, 14-day trial CTA",
+      "slide_flow": [
+        "Slide 1: 60-min guilt vs 20-min momentum visual split",
+        "Slide 2: Phone UI showing instant bodyweight/dumbbell toggle",
+        "Slide 3: Sunlit home mat session mid-movement",
+        "Slide 4: Watch + phone sync + 14-day free trial lockup"
+      ],
+      "art_direction": "Cohesive morning slate and emerald accent palette"
+    },
+    {
+      "deliverable": "product_in_context",
+      "aspect_ratio": "16:9",
+      "layout": "Athlete resting hands on kettlebell beside phone tripod right-third; sunlit loft left",
+      "focal_zone": "Right-third focused athlete and active timer screen",
+      "overlay_zone": "Left-half soft bright interior wall for app subscription headline",
+      "art_direction": "Authentic morning daylight energy, zero staged gym neon"
+    },
+    {
+      "deliverable": "story_reels_cover",
+      "aspect_ratio": "9:16",
+      "layout": "Vertical smartphone + smartwatch wrist check centered in middle 60% safe zone",
+      "safe_zone": "Clean architectural wall top 15% and mat floor bottom 22%",
+      "art_direction": "Dynamic upward angle emphasizing readiness and focus"
+    },
+    {
+      "deliverable": "marketplace_hero_cutout",
+      "aspect_ratio": "1:1",
+      "layout": "Crisp angled smartphone + companion watch showing training UI on pure #FFFFFF",
+      "background": "#FFFFFF opaque seamless",
+      "art_direction": "Clean app showcase device mockup with subtle natural base shadow"
+    }
+  ],
+  "video_beat_structure": {
+    "pacing_bpm": 126,
+    "music_direction": "Upbeat kinetic percussion with clean bass pulse and breath-timed pauses",
+    "beats": [
+      {
+        "id": "s01",
+        "time_range": "00s-08s",
+        "duration_sec": 8,
+        "purpose": "Time-crunch gym frustration hook + 20-min app reveal",
+        "visual_direction": "Closed gym bag by front door snapping cleanly to sunlit living-room mat & phone timer",
+        "soundscape": "Sharp stopwatch click and upbeat percussion drop",
+        "line_template": "No time for an hour at the gym? Try {product_name}."
+      },
+      {
+        "id": "s02",
+        "time_range": "08s-18s",
+        "duration_sec": 10,
+        "purpose": "Adaptive equipment swap & guided tempo demo",
+        "visual_direction": "Tap on phone screen, crisp dumbbell set, smartwatch haptic tempo pulse",
+        "soundscape": "Clean UI tap, steady kettlebell breath, crisp rhythmic click",
+        "line_template": "{key_feature_0} builds strength right on your schedule."
+      },
+      {
+        "id": "s03",
+        "time_range": "18s-26s",
+        "duration_sec": 8,
+        "purpose": "Post-session energy & streak payoff",
+        "visual_direction": "Satisfied athlete wiping brow with towel as green completion ring settles on screen",
+        "soundscape": "Satisfying completion chime and uplifting synth chord",
+        "line_template": "Stay consistent every week with {brand_name}."
+      },
+      {
+        "id": "s04",
+        "time_range": "26s-30s",
+        "duration_sec": 4,
+        "purpose": "Free trial CTA end-card",
+        "visual_direction": "Deep slate end-card with emerald trial CTA",
+        "soundscape": "Crisp two-note resolution",
+        "line_template": "{offer_cta}"
+      }
+    ]
+  }
+}

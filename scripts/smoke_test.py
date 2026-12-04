@@ -102,7 +102,43 @@ def main() -> int:
             check=True,
         )
 
-        # 7. Compile-check every Python file across the repo
+        # 7. Test v0.3 additions: curated templates, Comic/Manga composer & local MCP server
+        subprocess.run(
+            [sys.executable, str(ROOT / "scripts" / "campaign_builder.py"), "--list-templates"],
+            check=True, capture_output=True,
+        )
+        tpl_dir = work / "tpl_campaign"
+        subprocess.run(
+            [
+                sys.executable, str(ROOT / "scripts" / "campaign_builder.py"),
+                "--template", "saas-launch",
+                "--out", str(tpl_dir),
+            ],
+            check=True, capture_output=True,
+        )
+        assert (tpl_dir / "campaign_board.html").exists(), "Template campaign build failed"
+
+        comic_html = work / "manga.html"
+        comic_svg = work / "manga.svg"
+        subprocess.run(
+            [
+                sys.executable, str(ROOT / "scripts" / "comic_composer.py"),
+                "--sample-page", "--style", "manga", "--layout", "5-panel-dramatic",
+                "--output", str(comic_html), "--svg-out", str(comic_svg),
+            ],
+            check=True, capture_output=True,
+        )
+        assert comic_html.exists() and comic_svg.exists(), "Comic composer output missing"
+
+        mcp_tools = subprocess.run(
+            [sys.executable, str(ROOT / "scripts" / "mcp_server.py"), "--list-tools"],
+            check=True, capture_output=True, text=True,
+        )
+        parsed_tools = json.loads(mcp_tools.stdout)
+        tools_list = parsed_tools.get("tools", []) if isinstance(parsed_tools, dict) else parsed_tools
+        assert isinstance(tools_list, list) and len(tools_list) >= 6, "MCP server tool catalog missing"
+
+        # 8. Compile-check every Python file across the repo
         py_files = sorted(ROOT.rglob("*.py"))
         for pf in py_files:
             subprocess.run([sys.executable, "-m", "py_compile", str(pf)], check=True)

@@ -1,0 +1,194 @@
+{
+  "slug": "specialty-coffee",
+  "title": "Specialty Coffee & Craft Beverage DTC",
+  "vertical": "Food & Beverage DTC",
+  "summary": "Sensory crema/pour macro photography, cost-per-cup savings hooks, and tactile packaging aesthetics for roasters and craft drinks.",
+  "tags": ["coffee", "beverage", "food", "dtc", "roaster"],
+  "brand": {
+    "name": "Kuroha Roasters",
+    "tagline": "Precision cold-brew concentrate brewed for 18 hours in cedar-lined vats.",
+    "category": "Specialty Beverage / Craft Coffee DTC",
+    "domain": "kuroharoasters.example",
+    "voice": {
+      "tone": "Crisp, tactile, craft-obsessed, zero-fluff",
+      "personality": ["Architectural", "Sensorial", "Direct"],
+      "do": [
+        "Lead with measurable brew specs (18-hour steep, servings per bottle, cost per cup)",
+        "Use grounded sensory textures: dark cacao, roasted cedar, chilled amber glass",
+        "Keep headlines under 7 words for thumb-stopping mobile legibility"
+      ],
+      "dont": [
+        "Never invent medical, energy-boost clinical, or certified organic claims unless supplied",
+        "Avoid generic hype words like 'revolutionary' or 'miracle'",
+        "Never alter bottle silhouette, cap finish, or front-label wordmark"
+      ]
+    }
+  },
+  "product": {
+    "name": "Kuroha Reserve Cold Brew Concentrate (500ml)",
+    "summary": "Small-batch single-origin dark roast steeped 18 hours in filtered soft water and bottled in UV-shielded amber glass for 12 barista-grade iced coffees per bottle.",
+    "price_tier": "$24 / bottle (12 servings)",
+    "key_features": [
+      "18-hour cold extraction for low acidity and velvet cacao finish",
+      "UV-amber apothecary bottle with precision pour collar",
+      "12 cafe-strength servings per 500ml bottle (0g added sugar)",
+      "Ready in 10 seconds over ice, oat milk, or tonic"
+    ],
+    "value_props": [
+      "Save $48/week vs daily cafe iced lattes without sacrificing crema depth",
+      "Smooth dark-chocolate profile with 65% less bitterness than hot-brewed iced coffee",
+      "Zero sugar, zero preservatives, shelf-stable until opened"
+    ],
+    "proof_points": [
+      "18-hour slow steep at 4C",
+      "12 servings per 500ml bottle ($2.00 per glass)",
+      "4.9/5 average across 1,400+ home espresso converts"
+    ],
+    "offer_cta": "Try the 2-Bottle Starter Kit — Free Pour Spout"
+  },
+  "palette": {
+    "primary": "#1E1A17",
+    "secondary": "#8C4A27",
+    "accent": "#D98A3C",
+    "surface": "#F5EFE6",
+    "ink": "#14110F",
+    "muted": "#6E6259"
+  },
+  "target_personas": [
+    {
+      "name": "The Home Desk Barista",
+      "role": "Remote designer / engineer (25-38)",
+      "pain_points": [
+        "Spends $7+ daily on watered-down cafe iced americanos",
+        "Morning espresso cleanup takes too long between meetings"
+      ],
+      "desired_outcome": "Cafe-grade velvety iced coffee in 10 seconds at home",
+      "objection": "Bottled concentrates usually taste metallic or burnt",
+      "angle": "18-hour cold steep in UV-amber glass locks in dark cacao sweetness"
+    },
+    {
+      "name": "The Clean-Label Minimalist",
+      "role": "Active wellness-focused buyer (24-42)",
+      "pain_points": [
+        "RTD canned coffees hide syrups, gums, and seed oils"
+      ],
+      "desired_outcome": "Single-ingredient clean coffee with zero sugar crash",
+      "objection": "Unsweetened black cold brew tastes harsh without syrup",
+      "angle": "Soft-water 4C extraction cuts acidity so it drinks smooth black"
+    },
+    {
+      "name": "The Design-Conscious Host",
+      "role": "Aesthetic kitchen curator (28-45)",
+      "pain_points": [
+        "Plastic grocery jugs clutter the fridge and counter"
+      ],
+      "desired_outcome": "Counter-worthy amber glass apothecary bottle for weekend brunch",
+      "objection": "Looks nice, but is it worth $24?",
+      "angle": "12 full pours per bottle ($2/glass) in recyclable UV-amber glass"
+    }
+  ],
+  "compliance_guardrails": [
+    "All numeric stats (steep hours, servings, price per cup) must match supplied brief facts only.",
+    "No unverified health, weight-loss, or certified organic claims.",
+    "Maintain >= 15% clean negative space on paid-social posters for headline overlays."
+  ],
+  "visual_art_direction": {
+    "style": "Warm tactile apothecary coffee editorial with kinetic liquid-over-ice freeze-frames",
+    "lighting": "Low-angle golden morning sidelight creating glowing caramel refraction through glass",
+    "lens_and_framing": "85mm f/2.8 for hero bottle stillness; 100mm macro for swirling oat-milk ribbons",
+    "set_design": "Charred cedar block, honed travertine coaster, crystal-clear cubed ice, condensation beads",
+    "color_grading": "Rich roasted espresso blacks, toasted caramel midtones, warm cream highlights",
+    "typography_notes": "Clean architectural sans paired with small-caps roast spec stamps"
+  },
+  "hook_formulas": {
+    "pain_hook": "Still paying $7 for watered-down cafe iced coffee every morning?",
+    "outcome_proof": "{proof_point} — velvet cacao cold brew in ten seconds flat.",
+    "curiosity_offer": "Why espresso lovers are ditching morning portafilter cleanup for {product_name}."
+  },
+  "static_ad_recipes": [
+    {
+      "deliverable": "hero_poster",
+      "aspect_ratio": "4:5",
+      "layout": "Amber glass bottle beside a crystal tumbler catching a mid-air cold brew swirl",
+      "focal_zone": "Lower two-thirds charred cedar plinth with chilled condensation droplets",
+      "overlay_zone": "Upper-third matte cream negative space for bold $2/glass headline",
+      "art_direction": "Warm amber rim light glowing through swirling dark-roast liquid"
+    },
+    {
+      "deliverable": "paid_social_carousel",
+      "aspect_ratio": "1:1",
+      "layout": "4-slide price-per-cup hook, 18h extraction macro, oat-milk pour, starter kit CTA",
+      "slide_flow": [
+        "Slide 1: $7 cafe receipt vs $2 craft glass contrast",
+        "Slide 2: Macro roasted beans & amber glass collar detail",
+        "Slide 3: Oat-milk ribbon blooming in iced glass",
+        "Slide 4: 2-bottle starter pack + free pour spout badge zone"
+      ],
+      "art_direction": "Warm parchment and espresso wood-grain continuity"
+    },
+    {
+      "deliverable": "product_in_context",
+      "aspect_ratio": "16:9",
+      "layout": "Sunlit kitchen marble counter right-third with calm morning bokeh left",
+      "focal_zone": "Right-third bottle + iced glass condensation",
+      "overlay_zone": "Left-half softly defocused oak kitchen wall for web banner copy",
+      "art_direction": "Golden 8am window flare and tactile stoneware"
+    },
+    {
+      "deliverable": "story_reels_cover",
+      "aspect_ratio": "9:16",
+      "layout": "Top-down pour stream into iced glass centered in safe middle 60%",
+      "safe_zone": "Clean dark roast backdrop in top 15% and bottom 22%",
+      "art_direction": "Dramatic caramel liquid ribbon frozen at 1/2000s shutter"
+    },
+    {
+      "deliverable": "marketplace_hero_cutout",
+      "aspect_ratio": "1:1",
+      "layout": "Front-facing 500ml amber glass bottle centered on pure #FFFFFF",
+      "background": "#FFFFFF opaque seamless",
+      "art_direction": "Crisp label typography and natural base contact shadow"
+    }
+  ],
+  "video_beat_structure": {
+    "pacing_bpm": 116,
+    "music_direction": "Crisp acoustic percussion groove with warm upright bass pulse",
+    "beats": [
+      {
+        "id": "s01",
+        "time_range": "00s-08s",
+        "duration_sec": 8,
+        "purpose": "Cafe cost frustration hook + bottle snap reveal",
+        "visual_direction": "Watered-down cafe cup snapping cleanly to amber bottle on chilled cedar plinth",
+        "soundscape": "Ice cubes clinking cleanly into heavy glass",
+        "line_template": "Still spending seven dollars on watered-down iced coffee? Meet {product_name}."
+      },
+      {
+        "id": "s02",
+        "time_range": "08s-18s",
+        "duration_sec": 10,
+        "purpose": "10-second pour ritual demonstration",
+        "visual_direction": "Macro concentrate pour over clear ice, silky oat-milk bloom, crisp swirl",
+        "soundscape": "Rich velvety pour sound + crisp ceramic stir",
+        "line_template": "{key_feature_0} pours cafe-grade richness in ten seconds."
+      },
+      {
+        "id": "s03",
+        "time_range": "18s-26s",
+        "duration_sec": 8,
+        "purpose": "Morning desk enjoyment & savings proof",
+        "visual_direction": "Creator taking first calm sip at sunlit desk beside amber bottle",
+        "soundscape": "Relaxed exhale and warm morning room tone",
+        "line_template": "Twelve smooth glasses per bottle with {brand_name}."
+      },
+      {
+        "id": "s04",
+        "time_range": "26s-30s",
+        "duration_sec": 4,
+        "purpose": "Starter kit CTA end-card",
+        "visual_direction": "Espresso-dark end-card with caramel accent CTA",
+        "soundscape": "Warm acoustic guitar harmonic resolve",
+        "line_template": "{offer_cta}"
+      }
+    ]
+  }
+}

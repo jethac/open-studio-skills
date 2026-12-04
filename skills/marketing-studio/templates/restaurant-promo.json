@@ -1,0 +1,193 @@
+{
+  "slug": "restaurant-promo",
+  "title": "Local Hospitality & Culinary Launch",
+  "vertical": "Hospitality & Local Culinary",
+  "summary": "Warm candlelit tabletop plating, chef-pass motion hooks, and reservation/tasting-menu conversion CTAs.",
+  "tags": ["restaurant", "food", "local", "hospitality", "dining"],
+  "brand": {
+    "name": "Hearth & Shio",
+    "tagline": "Wood-fired seasonal izakaya & binchotan skewers in the Arts District.",
+    "category": "Local Hospitality / Dining",
+    "domain": "hearthandshio.example",
+    "voice": {
+      "tone": "Warm, sensory, inviting, neighborhood-proud",
+      "personality": ["Tactile", "Convivial", "Crafted"],
+      "do": [
+        "Lead with sizzle, smoke, seasonal ingredients, and neighborhood warmth",
+        "Keep reservation windows, seating times, or prix-fixe pricing crystal clear",
+        "Feature real tabletop textures: stoneware, ember glow, handmade glassware"
+      ],
+      "dont": [
+        "Never invent Michelin ratings, awards, or fake scarcity ('last table ever') unless true",
+        "Avoid sterile overhead flash photography that flattens food texture",
+        "Never clutter appetizing dish photography with heavy coupon-style starbursts"
+      ]
+    }
+  },
+  "product": {
+    "name": "Autumn Binchotan Tasting Menu (6 Courses)",
+    "summary": "Six-course chef's counter tasting menu celebrating ember-charred seasonal vegetables, dry-aged coastal fish, and hand-pulled dashi broth.",
+    "price_tier": "$78 per guest / $45 optional pairing",
+    "key_features": [
+      "Live binchotan charcoal hearth visible from all 18 counter seats",
+      "Daily-sourced coastal seafood & peak-harvest farm produce",
+      "Zero-proof botanical yuzu pairings alongside small-batch sake",
+      "Instant online counter & patio reservations Thu–Sun"
+    ],
+    "value_props": [
+      "Intimate wood-fired dinner experience without formal white-tablecloth stiffness",
+      "Every course plated straight off glowing charcoal within seconds",
+      "Vegetarian & pescatarian tasting tracks crafted with equal fire depth"
+    ],
+    "proof_points": [
+      "6-course seasonal tasting menu at $78/guest",
+      "18-seat live hearth counter in the Arts District",
+      "4.9/5 rating across 410+ neighborhood diners"
+    ],
+    "offer_cta": "Book Your Weekend Hearth Seat"
+  },
+  "palette": {
+    "primary": "#1B1614",
+    "secondary": "#7A3E26",
+    "accent": "#E88B38",
+    "surface": "#F6EFE7",
+    "ink": "#14100E",
+    "muted": "#7D6E65"
+  },
+  "target_personas": [
+    {
+      "name": "The Date-Night Planner",
+      "role": "Local couple / creative professional (26-44)",
+      "pain_points": [
+        "Overpriced loud dining rooms with rushed 75-minute table turns"
+      ],
+      "desired_outcome": "Warm, intimate counter theater with memorable dishes worth talking about",
+      "objection": "Tasting menus often feel pretentious or leave you hungry",
+      "angle": "Six generous ember-fired courses at an open 18-seat neighborhood counter"
+    },
+    {
+      "name": "The Culinary Explorer",
+      "role": "Weekend foodie group (25-48)",
+      "pain_points": [
+        "Same predictable brunch and pasta menus everywhere in town"
+      ],
+      "desired_outcome": "Distinctive binchotan smoke, seasonal dashi, and thoughtful zero-proof pairings",
+      "objection": "Hard to tell if the menu accommodates non-drinkers or dietary preferences",
+      "angle": "Dedicated botanical pairings and fire-roasted seasonal tracks every night"
+    },
+    {
+      "name": "The Out-of-Town Host",
+      "role": "Local resident entertaining visiting friends (30-55)",
+      "pain_points": [
+        "Wants a reliable neighborhood gem that feels special without downtown parking hassle"
+      ],
+      "desired_outcome": "Easy reservation booking and effortless hospitality from first pour to dessert",
+      "objection": "Concerned about weekend booking availability",
+      "angle": "Thursday–Sunday patio & counter drops open two weeks ahead"
+    }
+  ],
+  "compliance_guardrails": [
+    "Only cite menu prices, course counts, hours, and ratings confirmed in the brief.",
+    "Include dietary/allergy flexibility notes accurately without making medical allergen guarantees.",
+    "Leave >= 15% clean dark-charcoal or cream margin so dish photography breathes without text crowding."
+  ],
+  "visual_art_direction": {
+    "style": "Intimate candlelit culinary editorial with rising charcoal steam and warm stoneware textures",
+    "lighting": "Warm 2700K practical hearth glow + soft camera-left diffuser catching glaze sheen",
+    "lens_and_framing": "50mm f/1.8 shallow depth for intimate counter energy; 85mm macro for sear & steam",
+    "set_design": "Charred cedar counter, handmade speckled ceramic plates, brass chopsticks, flickering amber light",
+    "color_grading": "Deep roasted umber shadows, warm ember highlights, natural crisp ingredient greens",
+    "typography_notes": "Warm editorial serif headings paired with crisp reservation time/price pills"
+  },
+  "hook_formulas": {
+    "pain_hook": "Skip another loud, forgettable Friday dinner reservation.",
+    "outcome_proof": "{proof_point} — plated straight off glowing binchotan charcoal.",
+    "curiosity_offer": "Inside the 18-seat neighborhood counter serving {product_name}."
+  },
+  "static_ad_recipes": [
+    {
+      "deliverable": "hero_poster",
+      "aspect_ratio": "4:5",
+      "layout": "Chef plating ember-seared signature skewer on speckled ceramic with glowing charcoal bokeh",
+      "focal_zone": "Lower two-thirds glazed stoneware dish with crisp rising wisp of smoke",
+      "overlay_zone": "Upper-third warm charcoal shadow gradient for dinner invitation headline",
+      "art_direction": "Warm ember rim light highlighting glaze gloss and charred edges"
+    },
+    {
+      "deliverable": "paid_social_carousel",
+      "aspect_ratio": "1:1",
+      "layout": "4-slide hearth sizzle hook, signature course, zero-proof pour, table booking CTA",
+      "slide_flow": [
+        "Slide 1: Live binchotan ember flare + dish sear",
+        "Slide 2: Macro dashi broth pour over charred greens",
+        "Slide 3: Candlelit counter toast with handmade ceramics",
+        "Slide 4: Tasting menu price + weekend seat reservation CTA"
+      ],
+      "art_direction": "Cohesive warm tungsten candlelit color grade"
+    },
+    {
+      "deliverable": "product_in_context",
+      "aspect_ratio": "16:9",
+      "layout": "Wide intimate counter spread right-third with glowing hearth depth left",
+      "focal_zone": "Right-third 3 signature stoneware plates + glassware",
+      "overlay_zone": "Left-half softly blurred warm dining room for neighborhood promo copy",
+      "art_direction": "Inviting dusk hospitality warmth"
+    },
+    {
+      "deliverable": "story_reels_cover",
+      "aspect_ratio": "9:16",
+      "layout": "Vertical chef-pass plating flare centered in middle 60% safe zone",
+      "safe_zone": "Warm shadowy cedar top 15% and bottom 22%",
+      "art_direction": "Golden glaze drizzle frozen mid-pour under hearth glow"
+    },
+    {
+      "deliverable": "marketplace_hero_cutout",
+      "aspect_ratio": "1:1",
+      "layout": "Signature bottled yuzu-kosho tare / gift box centered on pure #FFFFFF",
+      "background": "#FFFFFF opaque seamless",
+      "art_direction": "Clean culinary pantry bottle & tasting voucher presentation"
+    }
+  ],
+  "video_beat_structure": {
+    "pacing_bpm": 112,
+    "music_direction": "Warm upright bass groove with subtle brushed snare and room ambiance",
+    "beats": [
+      {
+        "id": "s01",
+        "time_range": "00s-08s",
+        "duration_sec": 8,
+        "purpose": "Sensory fire-hearth hook",
+        "visual_direction": "Glowing binchotan coals erupting with gentle sparks, cutting cleanly to seared signature dish",
+        "soundscape": "Crisp binchotan crackle and hot skillet sear",
+        "line_template": "Looking for an unforgettable Friday table? Step up to {product_name}."
+      },
+      {
+        "id": "s02",
+        "time_range": "08s-18s",
+        "duration_sec": 10,
+        "purpose": "Chef plating & pairing rhythm",
+        "visual_direction": "3 tactile beats: tongs placing char, hot broth pour, chilled yuzu highball clink",
+        "soundscape": "Warm broth ladle pour, subtle glass clink, soft counter chatter",
+        "line_template": "{key_feature_0} brings six ember-fired courses straight to you."
+      },
+      {
+        "id": "s03",
+        "time_range": "18s-26s",
+        "duration_sec": 8,
+        "purpose": "Convivial dining payoff",
+        "visual_direction": "Guests smiling over candlelit counter spread as camera orbits warm stoneware",
+        "soundscape": "Warm laughter murmur and mellow bass swell",
+        "line_template": "Warm fire, seasonal craft, zero rush at {brand_name}."
+      },
+      {
+        "id": "s04",
+        "time_range": "26s-30s",
+        "duration_sec": 4,
+        "purpose": "Reservation CTA end-card",
+        "visual_direction": "Charcoal end-card with amber reservation CTA",
+        "soundscape": "Warm ceramic chime resolve",
+        "line_template": "{offer_cta}"
+      }
+    ]
+  }
+}

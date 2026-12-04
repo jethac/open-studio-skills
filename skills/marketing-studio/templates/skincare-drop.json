@@ -1,0 +1,194 @@
+{
+  "slug": "skincare-drop",
+  "title": "DTC Skincare & Beauty Drop",
+  "vertical": "DTC Beauty & Skincare",
+  "summary": "Tactile serum/glass macro lighting, ingredient transparency guardrails, and routine-reveal hooks for clean-beauty product drops.",
+  "tags": ["dtc", "beauty", "skincare", "cosmetics", "drop"],
+  "brand": {
+    "name": "Solvéa Botanicals",
+    "tagline": "Barrier-first barrier serum formulated with 5% panthenol and cold-pressed squalane.",
+    "category": "DTC Skincare / Clean Beauty",
+    "domain": "solveabotanicals.example",
+    "voice": {
+      "tone": "Sensorial, transparent, calm, clinically grounded",
+      "personality": ["Luminous", "Honest", "Editorial"],
+      "do": [
+        "Highlight exact active concentrations and tactile finish (dewy, non-sticky, fragrance-free)",
+        "Pair sensory textures (frosted glass, silky serum ribbon, sunlit porcelain) with routine ease",
+        "Keep copy calm and confident without aggressive fear-mongering"
+      ],
+      "dont": [
+        "Never make drug/medical claims ('cures eczema', 'erases wrinkles overnight', 'dermatologist-proven to heal')",
+        "Never airbrush away realistic skin pore texture in lifestyle imagery",
+        "Never distort dropper proportions or front-label typography"
+      ]
+    }
+  },
+  "product": {
+    "name": "Solvéa Cloud Barrier Serum (30ml)",
+    "summary": "Lightweight Milky-gel barrier serum combining 5% pro-vitamin B5, oat ceramides, and sugarcane squalane for calm, hydrated skin under SPF or makeup.",
+    "price_tier": "$38 / 30ml dropper bottle",
+    "key_features": [
+      "5% D-Panthenol + bio-identical oat ceramide complex",
+      "Zero essential oils, zero drying alcohols, zero synthetic fragrance",
+      "Featherlight milky emulsion absorbs in 15 seconds with zero pilling",
+      "Recyclable UV-frosted glass bottle with precision glass pipette"
+    ],
+    "value_props": [
+      "Replaces 3 heavy barrier creams with one breathable morning & night step",
+      "Calms tight, over-exfoliated skin without clogging pores",
+      "Layers seamlessly beneath mineral sunscreen and daily tint"
+    ],
+    "proof_points": [
+      "94% reported calmer-feeling skin in 14-day user panel (n=110)",
+      "Fragrance-free & non-comedogenic tested formula",
+      "4.8/5 across 820+ sensitive-skin buyers"
+    ],
+    "offer_cta": "Shop Drop 04 — Free Travel Mini Included"
+  },
+  "palette": {
+    "primary": "#2C2623",
+    "secondary": "#9E7B66",
+    "accent": "#D89A7E",
+    "surface": "#F7F1EB",
+    "ink": "#1E1917",
+    "muted": "#7D7068"
+  },
+  "target_personas": [
+    {
+      "name": "The Over-Exfoliated Minimalist",
+      "role": "Skincare enthusiast (22-36)",
+      "pain_points": [
+        "Actives and retinoids leave skin flaky, tight, and stinging",
+        "Thick barrier balms feel greasy under daytime sunscreen"
+      ],
+      "desired_outcome": "Calm, bouncy hydration in one breathable step",
+      "objection": "Milky serums often pill under SPF",
+      "angle": "Absorbs in 15 seconds with zero pilling—5% panthenol + oat ceramides"
+    },
+    {
+      "name": "The Ingredient Label Reader",
+      "role": "Sensitive-skin buyer (26-44)",
+      "pain_points": [
+        "Hidden botanical fragrances trigger redness"
+      ],
+      "desired_outcome": "Short, transparent INCI list she can trust daily",
+      "objection": "Clean beauty drops often hide essential oils behind 'natural scent'",
+      "angle": "Zero essential oils, zero fragrance—every active concentration printed up front"
+    },
+    {
+      "name": "The Aesthetic Vanity Curator",
+      "role": "Editorial beauty collector (24-38)",
+      "pain_points": [
+        "Cluttered plastic squeeze tubes ruin bathroom shelf calm"
+      ],
+      "desired_outcome": "Sculptural frosted-glass dropper worthy of the top shelf",
+      "objection": "Pretty packaging doesn't always match formula quality",
+      "angle": "94% calmer-feeling skin in 14 days inside weighted UV-frosted glass"
+    }
+  ],
+  "compliance_guardrails": [
+    "Stick strictly to cosmetic appearance/feel claims (hydrating, calming-feeling, dewy finish); no medical cure claims.",
+    "Cite consumer panel numbers accurately with sample context when referenced.",
+    "Maintain realistic skin texture in lifestyle frames and >= 15% airy negative space for serif overlays."
+  ],
+  "visual_art_direction": {
+    "style": "Sunlit editorial apothecary minimalism with sculptural stone and liquid serum refraction",
+    "lighting": "Diffused morning window light through sheer linen with warm caustic glass refraction",
+    "lens_and_framing": "100mm macro f/4 for droplet refraction; 85mm f/2.8 for hero bottle stillness",
+    "set_design": "Honed travertine stone, curved ceramic arches, crisp water ripples, frosted glass texture",
+    "color_grading": "Warm alabaster highlights, creamy terracotta warmth, natural espresso ink shadows",
+    "typography_notes": "High-contrast modern editorial serif paired with tracked clean sans labels"
+  },
+  "hook_formulas": {
+    "pain_hook": "If your barrier stings after moisturizer, stop layering 5 heavy creams.",
+    "outcome_proof": "{proof_point} — meet the 15-second milky serum built for sensitive routines.",
+    "curiosity_offer": "Why dermatology-minded minimalists are swapping thick balms for {product_name}."
+  },
+  "static_ad_recipes": [
+    {
+      "deliverable": "hero_poster",
+      "aspect_ratio": "4:5",
+      "layout": "Frosted dropper bottle on travertine plinth with suspended golden-hour droplet",
+      "focal_zone": "Lower-center bottle silhouette catching backlit amber refraction",
+      "overlay_zone": "Clean upper-third warm linen negative space for serif drop announcement",
+      "art_direction": "Soft caustic light streak across honed stone with gentle natural shadow"
+    },
+    {
+      "deliverable": "paid_social_carousel",
+      "aspect_ratio": "1:1",
+      "layout": "4-slide texture, active breakdown, skin finish, and drop offer",
+      "slide_flow": [
+        "Slide 1: Bottle + rich milky serum swirl hook",
+        "Slide 2: Macro pipette droplet + 3 hero ingredient callouts",
+        "Slide 3: Realistic sunlit cheekbone dewy finish",
+        "Slide 4: Frosted bottle + limited drop bonus mini offer"
+      ],
+      "art_direction": "Warm sandstone and porcelain seamless surfaces throughout"
+    },
+    {
+      "deliverable": "product_in_context",
+      "aspect_ratio": "16:9",
+      "layout": "Sunlit bathroom marble vanity right-third with soft morning shadow left",
+      "focal_zone": "Right-third frosted bottle beside linen towel and ceramic tray",
+      "overlay_zone": "Left-half airy morning light wash for campaign tagline",
+      "art_direction": "Breezy sunlit editorial lifestyle stillness"
+    },
+    {
+      "deliverable": "story_reels_cover",
+      "aspect_ratio": "9:16",
+      "layout": "Centered vertical dropper ritual in middle 60% safe zone",
+      "safe_zone": "Airy warm plaster top 15% and bottom 22%",
+      "art_direction": "Macro glass pipette releasing a single pearlescent serum drop"
+    },
+    {
+      "deliverable": "marketplace_hero_cutout",
+      "aspect_ratio": "1:1",
+      "layout": "Upright frosted glass bottle centered on pure #FFFFFF",
+      "background": "#FFFFFF opaque seamless",
+      "art_direction": "Crisp beauty e-commerce studio shot with subtle refraction and base shadow"
+    }
+  ],
+  "video_beat_structure": {
+    "pacing_bpm": 108,
+    "music_direction": "Warm tactile lo-fi Rhodes chords with soft finger-snap rhythm",
+    "beats": [
+      {
+        "id": "s01",
+        "time_range": "00s-08s",
+        "duration_sec": 8,
+        "purpose": "Over-complicated routine contrast into calm bottle reveal",
+        "visual_direction": "Cluttered bathroom shelf snapping to a single frosted bottle on sunlit travertine",
+        "soundscape": "Soft porcelain clink and calm morning room tone",
+        "line_template": "Five barrier creams and still flaking? Meet {product_name}."
+      },
+      {
+        "id": "s02",
+        "time_range": "08s-18s",
+        "duration_sec": 10,
+        "purpose": "Macro texture & 15-second absorption demo",
+        "visual_direction": "Pipette drop on back of hand, silky blend sweep, matte-dewy finish close-up",
+        "soundscape": "Delicate glass dropper suction and soft skin glide",
+        "line_template": "{key_feature_0} sinks in cleanly in fifteen seconds."
+      },
+      {
+        "id": "s03",
+        "time_range": "18s-26s",
+        "duration_sec": 8,
+        "purpose": "Real-skin morning glow payoff",
+        "visual_direction": "Natural window-lit cheek profile smiling calmly as product rests beside mirror",
+        "soundscape": "Warm airy breath and gentle acoustic harmonic",
+        "line_template": "Calm, breathable hydration every day with {brand_name}."
+      },
+      {
+        "id": "s04",
+        "time_range": "26s-30s",
+        "duration_sec": 4,
+        "purpose": "Drop CTA end-card",
+        "visual_direction": "Minimalist espresso & terracotta card with drop CTA",
+        "soundscape": "Soft warm chime resolve",
+        "line_template": "{offer_cta}"
+      }
+    ]
+  }
+}
