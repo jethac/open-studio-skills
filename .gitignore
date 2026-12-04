@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+outputs/
+tmp/
+*.png
+*.jpg
+*.pdf
+*.pptx
+!docs/

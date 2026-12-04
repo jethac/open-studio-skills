@@ -1,0 +1,13 @@
+{
+  "name": "open-studio-skills",
+  "version": "0.1.0",
+  "description": "Vendor-neutral MIT Agent Skills for complete visual brandkits, commercial product photography, e-commerce marketplace cards, local seamless PBR/GLB 3D game asset tooling, and native Cloudflare Workers full-stack web apps.",
+  "license": "MIT",
+  "skills": [
+    "skills/brandkit",
+    "skills/product-photoshoot",
+    "skills/marketplace-cards",
+    "skills/pbr-3d-assets",
+    "skills/cf-fullstack-web"
+  ]
+}
