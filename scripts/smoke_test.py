@@ -56,7 +56,53 @@ def main() -> int:
             check=True, capture_output=True,
         )
 
-        # 5. Compile-check every Python file across the repo
+        # 5. Test Marketing Studio campaign_builder.py (sample-brief offline mode)
+        camp_dir = work / "campaign"
+        subprocess.run(
+            [
+                sys.executable, str(ROOT / "scripts" / "campaign_builder.py"),
+                "--sample-brief",
+                "--out", str(camp_dir),
+            ],
+            check=True,
+        )
+        for req_file in (
+            "campaign_brief.json",
+            "image_prompts.json",
+            "video_manifest_9x16.json",
+            "ad_copy_matrix.json",
+            "campaign_board.html",
+        ):
+            assert (camp_dir / req_file).exists(), f"Missing campaign output: {req_file}"
+
+        # 6. Test UGC Ad Factory & deterministic Hook/Virality Scorer
+        ugc_dir = work / "ugc"
+        subprocess.run(
+            [
+                sys.executable, str(ROOT / "scripts" / "ugc_ad_planner.py"),
+                "plan",
+                "--product", "Studio Desk Lamp",
+                "--audience", "Video editors",
+                "--pain-point", "Harsh overhead glare during night edits",
+                "--benefit", "CRI 98 bias lighting with zero screen reflection",
+                "--archetype", "pas",
+                "--duration", "30",
+                "--platform", "tiktok",
+                "--out", str(ugc_dir),
+            ],
+            check=True,
+        )
+        plan_files = list(ugc_dir.glob("*plan*.json"))
+        assert plan_files, f"No UGC plan JSON generated in {ugc_dir}"
+        subprocess.run(
+            [
+                sys.executable, str(ROOT / "scripts" / "ugc_ad_planner.py"),
+                "score", str(plan_files[0]),
+            ],
+            check=True,
+        )
+
+        # 7. Compile-check every Python file across the repo
         py_files = sorted(ROOT.rglob("*.py"))
         for pf in py_files:
             subprocess.run([sys.executable, "-m", "py_compile", str(pf)], check=True)
